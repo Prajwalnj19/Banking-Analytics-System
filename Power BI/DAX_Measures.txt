@@ -1,0 +1,11 @@
+Total Customers = COUNT(customers[customer_id])
+
+Total Accounts = COUNT(accounts[account_id])
+
+Total Deposits = SUM(accounts[balance_inr])
+
+Total Loans = SUM(loans[loan_amount_inr])
+
+Total Transactions = COUNT(transactions[transaction_id])
+
+Total Branches = COUNT(branches[branch_id])

@@ -1,0 +1,31 @@
+branch_id,branch_name,city,state,region,branch_type,opening_date,branch_manager,total_employees
+BR1000,Horizon National Bank - Mumbai Main Branch,Mumbai,Maharashtra,West,Semi-Urban,1998-03-15,Priya Nair,18
+BR1001,Horizon National Bank - Mysuru Park Street Branch,Mysuru,Karnataka,South,Urban,2002-05-01,Vivaan Desai,37
+BR1002,Horizon National Bank - Indore City Center Branch,Indore,Madhya Pradesh,Central,Semi-Urban,2019-12-26,Manish Mehta,22
+BR1003,Horizon National Bank - Patna Sector Branch,Patna,Bihar,East,Metro,2005-04-10,Vikram Reddy,10
+BR1004,Horizon National Bank - Chennai Sector Branch,Chennai,Tamil Nadu,South,Rural,2007-01-04,Shreya Nair,12
+BR1005,Horizon National Bank - Coimbatore Main Branch,Coimbatore,Tamil Nadu,South,Urban,2020-06-10,Sneha Desai,28
+BR1006,Horizon National Bank - Delhi Central Branch,Delhi,Delhi,North,Rural,2012-09-30,Sonal Joshi,37
+BR1007,Horizon National Bank - Raipur Central Branch,Raipur,Chhattisgarh,Central,Semi-Urban,2001-04-06,Reyansh Malhotra,23
+BR1008,Horizon National Bank - Lucknow Park Street Branch,Lucknow,Uttar Pradesh,North,Semi-Urban,2014-03-21,Pranav Verma,45
+BR1009,Horizon National Bank - Nashik City Center Branch,Nashik,Maharashtra,West,Semi-Urban,2004-11-02,Vivaan Iyer,16
+BR1010,Horizon National Bank - Visakhapatnam Main Branch,Visakhapatnam,Andhra Pradesh,South,Rural,1999-01-29,Amit Mehta,11
+BR1011,Horizon National Bank - Kochi MG Road Branch,Kochi,Kerala,South,Urban,2002-03-06,Diya Kapoor,35
+BR1012,Horizon National Bank - Kolkata Park Street Branch,Kolkata,West Bengal,East,Metro,2012-04-05,Vivaan Joshi,32
+BR1013,Horizon National Bank - Amritsar Park Street Branch,Amritsar,Punjab,North,Rural,2018-09-26,Sanjay Shah,24
+BR1014,Horizon National Bank - Varanasi Park Street Branch,Varanasi,Uttar Pradesh,North,Metro,2000-02-20,Neha Shah,42
+BR1015,Horizon National Bank - Chandigarh Main Branch,Chandigarh,Punjab,North,Semi-Urban,2010-04-05,Myra Chatterjee,15
+BR1016,Horizon National Bank - Ranchi Sector Branch,Ranchi,Jharkhand,East,Rural,2002-02-04,Vikram Das,37
+BR1017,Horizon National Bank - Thiruvananthapuram MG Road Branch,Thiruvananthapuram,Kerala,South,Semi-Urban,2017-06-15,Anika Patel,19
+BR1018,Horizon National Bank - Hyderabad Park Street Branch,Hyderabad,Telangana,South,Metro,2008-05-21,Kritika Mishra,40
+BR1019,Horizon National Bank - Bhopal Park Street Branch,Bhopal,Madhya Pradesh,Central,Urban,2001-11-09,Aarav Trivedi,31
+BR1020,Horizon National Bank - Nagpur Main Branch,Nagpur,Maharashtra,West,Urban,2019-03-13,Kritika Rao,41
+BR1021,Horizon National Bank - Dehradun MG Road Branch,Dehradun,Uttarakhand,North,Semi-Urban,2016-12-01,Kavya Chatterjee,9
+BR1022,Horizon National Bank - Ludhiana MG Road Branch,Ludhiana,Punjab,North,Semi-Urban,2008-10-17,Deepak Patel,23
+BR1023,Horizon National Bank - Surat MG Road Branch,Surat,Gujarat,West,Urban,2020-06-13,Kabir Gupta,13
+BR1024,Horizon National Bank - Vadodara MG Road Branch,Vadodara,Gujarat,West,Rural,1998-02-07,Nisha Kumar,42
+BR1025,Horizon National Bank - Ahmedabad Main Branch,Ahmedabad,Gujarat,West,Urban,2000-10-04,Krishna Iyer,38
+BR1026,Horizon National Bank - Jaipur Park Street Branch,Jaipur,Rajasthan,West,Urban,2006-11-21,Varun Nair,41
+BR1027,Horizon National Bank - Pune Park Street Branch,Pune,Maharashtra,West,Rural,2004-07-02,Ashok Mishra,42
+BR1028,Horizon National Bank - Guwahati Central Branch,Guwahati,Assam,East,Semi-Urban,2012-11-24,Ashok Kapoor,31
+BR1029,Horizon National Bank - Bengaluru City Center Branch,Bengaluru,Karnataka,South,Rural,2000-06-05,Siddharth Naidu,23

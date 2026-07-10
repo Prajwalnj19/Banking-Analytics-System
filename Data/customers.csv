@@ -1,0 +1,801 @@
+customer_id,first_name,last_name,gender,date_of_birth,age,email,phone,city,state,occupation,annual_income_inr,customer_segment,kyc_status,onboarding_date,branch_id
+CUST10000,Aditya,Kumar,M,1956-11-20,69,aditya.kumar235@email.com,9172370545,Guwahati,Assam,Business Analyst,530914,Retail,Verified,2011-08-04,BR1017
+CUST10001,Rohan,Bhatt,M,1998-07-20,27,rohan.bhatt804@email.com,9607850824,Kolkata,West Bengal,Freelancer,898782,Retail,Verified,2012-03-05,BR1017
+CUST10002,Neha,Chatterjee,F,1991-11-18,34,neha.chatterjee820@email.com,9217326729,Indore,Madhya Pradesh,Sales Manager,1027114,Premium,Verified,2022-01-11,BR1027
+CUST10003,Myra,Chatterjee,F,1971-06-18,54,myra.chatterjee52@email.com,9800235246,Jaipur,Rajasthan,Data Analyst,379046,Retail,Verified,2012-02-04,BR1014
+CUST10004,Reyansh,Chatterjee,M,1998-07-27,27,reyansh.chatterjee400@email.com,9384759615,Bhopal,Madhya Pradesh,Retired,8858114,HNI,Verified,2025-08-16,BR1006
+CUST10005,Myra,Gupta,F,1981-08-14,44,myra.gupta52@email.com,9727255918,Kolkata,West Bengal,Student,868532,Retail,Verified,2021-11-29,BR1001
+CUST10006,Vivaan,Pillai,M,1962-03-10,63,vivaan.pillai123@email.com,9711684318,Dehradun,Uttarakhand,Sales Manager,371262,Retail,Verified,2010-11-22,BR1005
+CUST10007,Amit,Bhatt,M,2005-09-16,20,amit.bhatt272@email.com,9524971817,Surat,Gujarat,Chartered Accountant,7771131,HNI,Verified,2016-09-23,BR1010
+CUST10008,Priya,Chauhan,F,1961-07-05,64,priya.chauhan219@email.com,9643189555,Bengaluru,Karnataka,Marketing Executive,1109676,Premium,Verified,2017-10-30,BR1014
+CUST10009,Aryan,Mehta,M,1988-02-25,37,aryan.mehta9@email.com,9817112652,Lucknow,Uttar Pradesh,Data Analyst,869605,Retail,Verified,2024-11-17,BR1005
+CUST10010,Aryan,Reddy,M,1978-09-23,47,aryan.reddy620@email.com,9326161867,Chennai,Tamil Nadu,Lawyer,880097,Retail,Verified,2024-03-23,BR1028
+CUST10011,Divya,Menon,F,1977-07-12,48,divya.menon46@email.com,9103807155,Amritsar,Punjab,Lawyer,2230191,Premium,Verified,2024-04-16,BR1029
+CUST10012,Aadhya,Desai,F,1994-08-22,31,aadhya.desai559@email.com,9138684919,Patna,Bihar,Consultant,310139,Retail,Verified,2013-04-28,BR1022
+CUST10013,Myra,Verma,F,1982-08-28,43,myra.verma683@email.com,9210373808,Kochi,Kerala,Consultant,6024500,HNI,Verified,2019-02-12,BR1028
+CUST10014,Yash,Chauhan,M,1976-03-28,49,yash.chauhan755@email.com,9456681425,Dehradun,Uttarakhand,Freelancer,7518345,Corporate,Verified,2015-07-26,BR1005
+CUST10015,Aadhya,Naidu,F,1964-09-12,61,aadhya.naidu359@email.com,9427696198,Coimbatore,Tamil Nadu,Sales Manager,793554,Retail,Verified,2024-10-20,BR1027
+CUST10016,Sanjay,Kumar,M,1979-12-30,46,sanjay.kumar696@email.com,9675757257,Dehradun,Uttarakhand,Lawyer,14910981,Corporate,Pending,2012-08-02,BR1002
+CUST10017,Aadhya,Malhotra,F,1978-10-25,47,aadhya.malhotra621@email.com,9649136331,Mumbai,Maharashtra,Doctor,662479,Retail,Verified,2022-12-07,BR1003
+CUST10018,Rohan,Verma,M,1994-02-13,31,rohan.verma442@email.com,9175133802,Bengaluru,Karnataka,Lawyer,5805701,HNI,Verified,2024-11-17,BR1016
+CUST10019,Gaurav,Saxena,M,1981-12-10,44,gaurav.saxena197@email.com,9551450815,Surat,Gujarat,Bank Employee,1743895,Premium,Verified,2013-11-26,BR1009
+CUST10020,Pooja,Joshi,F,1955-01-14,70,pooja.joshi692@email.com,9329460134,Lucknow,Uttar Pradesh,HR Manager,637902,Retail,Verified,2013-10-22,BR1009
+CUST10021,Kabir,Pillai,M,1985-01-26,40,kabir.pillai826@email.com,9313814138,Delhi,Delhi,Chartered Accountant,9037689,Corporate,Verified,2015-06-29,BR1026
+CUST10022,Swati,Mishra,F,1961-07-14,64,swati.mishra410@email.com,9361976301,Indore,Madhya Pradesh,Chartered Accountant,8942090,HNI,Verified,2010-02-15,BR1013
+CUST10023,Varun,Chatterjee,M,1974-08-19,51,varun.chatterjee940@email.com,9230307805,Pune,Maharashtra,Retired,9861706,Corporate,Verified,2020-06-03,BR1025
+CUST10024,Rekha,Saxena,F,1994-09-15,31,rekha.saxena919@email.com,9270894498,Visakhapatnam,Andhra Pradesh,Student,1794941,Premium,Verified,2015-07-19,BR1026
+CUST10025,Rekha,Trivedi,F,2001-10-07,24,rekha.trivedi279@email.com,9460613550,Bhopal,Madhya Pradesh,Lawyer,761239,Retail,Verified,2011-10-23,BR1020
+CUST10026,Arjun,Mehta,M,1989-05-13,36,arjun.mehta556@email.com,9600282414,Ludhiana,Punjab,Freelancer,1770042,Premium,Verified,2019-06-04,BR1004
+CUST10027,Tanvi,Trivedi,F,1956-10-02,69,tanvi.trivedi306@email.com,9909037759,Dehradun,Uttarakhand,Bank Employee,1900300,Premium,Verified,2019-05-26,BR1028
+CUST10028,Nikhil,Mehta,M,1979-06-27,46,nikhil.mehta861@email.com,9601856351,Nagpur,Maharashtra,Chartered Accountant,652457,Retail,Rejected,2021-12-24,BR1015
+CUST10029,Yash,Bose,M,2005-08-19,20,yash.bose52@email.com,9379340713,Vadodara,Gujarat,Bank Employee,749433,Retail,Verified,2020-03-13,BR1000
+CUST10030,Priya,Trivedi,F,1989-01-05,36,priya.trivedi20@email.com,9904258674,Jaipur,Rajasthan,Data Analyst,17280878,Corporate,Verified,2017-11-06,BR1024
+CUST10031,Rajesh,Iyer,M,1958-08-12,67,rajesh.iyer130@email.com,9608482316,Thiruvananthapuram,Kerala,Doctor,5056552,HNI,Verified,2014-11-21,BR1000
+CUST10032,Preeti,Patel,F,1988-02-04,37,preeti.patel593@email.com,9127571992,Pune,Maharashtra,Civil Engineer,1243442,Premium,Verified,2018-06-02,BR1019
+CUST10033,Preeti,Gupta,F,1961-10-26,64,preeti.gupta816@email.com,9707665448,Guwahati,Assam,Business Analyst,1113703,Premium,Verified,2019-08-11,BR1022
+CUST10034,Diya,Pillai,F,1985-08-12,40,diya.pillai651@email.com,9989817696,Bengaluru,Karnataka,Retired,814013,Retail,Verified,2019-10-08,BR1027
+CUST10035,Gaurav,Pillai,M,1979-03-26,46,gaurav.pillai331@email.com,9363598427,Visakhapatnam,Andhra Pradesh,Teacher,9807728,HNI,Verified,2020-02-10,BR1025
+CUST10036,Varun,Das,M,1988-12-31,37,varun.das364@email.com,9956665975,Chandigarh,Punjab,Marketing Executive,640802,Retail,Verified,2023-05-16,BR1000
+CUST10037,Shreya,Sharma,F,2001-05-07,24,shreya.sharma708@email.com,9611201082,Kolkata,West Bengal,Student,726170,Retail,Verified,2010-05-22,BR1002
+CUST10038,Kabir,Mehta,M,1991-04-13,34,kabir.mehta353@email.com,9556881239,Ludhiana,Punjab,Data Analyst,686945,Retail,Verified,2025-10-06,BR1007
+CUST10039,Riya,Singh,F,1977-07-21,48,riya.singh197@email.com,9332341238,Ahmedabad,Gujarat,Student,1150725,Premium,Verified,2023-03-23,BR1003
+CUST10040,Ira,Pandey,F,1972-05-31,53,ira.pandey281@email.com,9148872110,Lucknow,Uttar Pradesh,Business Analyst,616950,Retail,Verified,2025-08-23,BR1007
+CUST10041,Rajesh,Mishra,M,1999-01-15,26,rajesh.mishra349@email.com,9297958983,Chennai,Tamil Nadu,Business Analyst,598151,Retail,Verified,2020-09-18,BR1027
+CUST10042,Ajay,Iyer,M,1990-12-13,35,ajay.iyer88@email.com,9366493008,Bhopal,Madhya Pradesh,Doctor,356213,Retail,Verified,2019-05-03,BR1002
+CUST10043,Varun,Pillai,M,1989-02-15,36,varun.pillai971@email.com,9918982730,Indore,Madhya Pradesh,Business Owner,749660,Retail,Verified,2015-12-08,BR1029
+CUST10044,Reyansh,Mehta,M,1970-08-05,55,reyansh.mehta34@email.com,9348545713,Patna,Bihar,Civil Engineer,728361,Retail,Verified,2025-10-07,BR1002
+CUST10045,Diya,Bhatt,F,1975-12-10,50,diya.bhatt231@email.com,9795392488,Varanasi,Uttar Pradesh,Chartered Accountant,1791582,Premium,Pending,2013-03-11,BR1008
+CUST10046,Vivaan,Rao,M,1982-08-06,43,vivaan.rao706@email.com,9426515425,Visakhapatnam,Andhra Pradesh,Bank Employee,1820972,Premium,Pending,2021-03-23,BR1023
+CUST10047,Kavya,Iyer,F,1958-07-30,67,kavya.iyer985@email.com,9824022357,Amritsar,Punjab,Pharmacist,954243,Premium,Verified,2010-06-19,BR1013
+CUST10048,Nisha,Verma,F,1970-09-19,55,nisha.verma993@email.com,9197970787,Bhopal,Madhya Pradesh,Student,1280611,Premium,Verified,2017-06-23,BR1016
+CUST10049,Kritika,Nair,F,1969-06-05,56,kritika.nair38@email.com,9588365604,Chandigarh,Punjab,Teacher,2289539,Premium,Verified,2017-04-02,BR1013
+CUST10050,Varun,Bose,M,2001-03-02,24,varun.bose193@email.com,9656670062,Raipur,Chhattisgarh,Consultant,1868835,Premium,Verified,2021-03-07,BR1000
+CUST10051,Rekha,Verma,F,1973-04-06,52,rekha.verma30@email.com,9776481264,Jaipur,Rajasthan,Architect,602020,Retail,Verified,2025-12-02,BR1017
+CUST10052,Kabir,Joshi,M,1956-03-24,69,kabir.joshi511@email.com,9869446962,Patna,Bihar,Civil Engineer,418972,Retail,Verified,2016-02-18,BR1013
+CUST10053,Radha,Menon,F,1997-05-13,28,radha.menon885@email.com,9174958005,Ahmedabad,Gujarat,Marketing Executive,702219,Retail,Verified,2019-04-23,BR1014
+CUST10054,Aditi,Naidu,F,2000-07-20,25,aditi.naidu458@email.com,9678296492,Jaipur,Rajasthan,Student,613058,Retail,Verified,2022-05-19,BR1026
+CUST10055,Kavya,Chauhan,F,1983-11-14,42,kavya.chauhan877@email.com,9932734539,Dehradun,Uttarakhand,Freelancer,9337055,Corporate,Verified,2020-08-10,BR1006
+CUST10056,Pooja,Bhatt,F,1968-08-24,57,pooja.bhatt539@email.com,9590622789,Bhopal,Madhya Pradesh,Software Engineer,648121,Retail,Verified,2019-03-13,BR1001
+CUST10057,Aditya,Menon,M,1978-10-11,47,aditya.menon978@email.com,9440012324,Chandigarh,Punjab,Student,1589052,Premium,Verified,2010-10-22,BR1019
+CUST10058,Ishaan,Chawla,M,1980-10-12,45,ishaan.chawla171@email.com,9845178074,Ahmedabad,Gujarat,Civil Engineer,403225,Retail,Pending,2011-01-12,BR1023
+CUST10059,Lakshmi,Verma,F,1981-04-27,44,lakshmi.verma175@email.com,9287979290,Kochi,Kerala,Teacher,556059,Retail,Verified,2018-07-31,BR1011
+CUST10060,Nikhil,Chauhan,M,1967-11-03,58,nikhil.chauhan923@email.com,9408842146,Ahmedabad,Gujarat,Data Analyst,1435459,Premium,Verified,2019-11-28,BR1014
+CUST10061,Nisha,Singh,F,1993-01-24,32,nisha.singh110@email.com,9354697684,Ludhiana,Punjab,Bank Employee,616797,Retail,Verified,2022-11-22,BR1008
+CUST10062,Preeti,Singh,F,1956-12-19,69,preeti.singh853@email.com,9407298630,Raipur,Chhattisgarh,Sales Manager,308491,Retail,Verified,2017-11-26,BR1021
+CUST10063,Rajesh,Gupta,M,1977-06-26,48,rajesh.gupta317@email.com,9946764061,Vadodara,Gujarat,Retired,2217532,Premium,Verified,2018-03-08,BR1024
+CUST10064,Aditya,Chauhan,M,1981-06-23,44,aditya.chauhan544@email.com,9638798023,Chandigarh,Punjab,Marketing Executive,510548,Retail,Verified,2015-10-07,BR1023
+CUST10065,Lakshmi,Singh,F,1985-05-22,40,lakshmi.singh991@email.com,9963919401,Ranchi,Jharkhand,Data Analyst,378957,Retail,Verified,2018-11-07,BR1003
+CUST10066,Rohan,Joshi,M,1966-02-01,59,rohan.joshi111@email.com,9824600232,Indore,Madhya Pradesh,Sales Manager,2125912,Premium,Verified,2023-11-24,BR1011
+CUST10067,Aditi,Kapoor,F,1974-11-10,51,aditi.kapoor120@email.com,9250084428,Nashik,Maharashtra,Business Analyst,2370266,Premium,Pending,2016-10-29,BR1002
+CUST10068,Ira,Nair,F,1976-01-24,49,ira.nair602@email.com,9897005281,Amritsar,Punjab,Chartered Accountant,775679,Retail,Verified,2024-09-09,BR1017
+CUST10069,Ajay,Menon,M,1991-08-13,34,ajay.menon876@email.com,9489431174,Jaipur,Rajasthan,Doctor,1829842,Premium,Rejected,2018-03-29,BR1001
+CUST10070,Ananya,Bose,F,1979-10-02,46,ananya.bose52@email.com,9944814262,Kolkata,West Bengal,Lawyer,6058546,HNI,Verified,2012-10-28,BR1003
+CUST10071,Aditya,Pandey,M,2004-09-20,21,aditya.pandey284@email.com,9255357534,Kolkata,West Bengal,Chartered Accountant,544316,Retail,Verified,2013-11-30,BR1018
+CUST10072,Deepak,Mishra,M,1957-04-24,68,deepak.mishra179@email.com,9384936197,Hyderabad,Telangana,Business Analyst,549489,Retail,Verified,2019-06-11,BR1000
+CUST10073,Gaurav,Iyer,M,1997-09-22,28,gaurav.iyer969@email.com,9760465943,Indore,Madhya Pradesh,Business Analyst,414351,Retail,Verified,2024-10-11,BR1024
+CUST10074,Kavya,Chawla,F,1957-10-17,68,kavya.chawla730@email.com,9576271425,Mumbai,Maharashtra,Teacher,2338851,Premium,Verified,2017-03-23,BR1015
+CUST10075,Aditya,Reddy,M,1979-09-03,46,aditya.reddy465@email.com,9642831335,Visakhapatnam,Andhra Pradesh,Architect,640981,Retail,Verified,2025-09-27,BR1020
+CUST10076,Pranav,Chawla,M,2004-06-18,21,pranav.chawla848@email.com,9586940738,Mysuru,Karnataka,Bank Employee,773489,Retail,Verified,2012-02-18,BR1027
+CUST10077,Sneha,Kumar,F,1977-11-13,48,sneha.kumar96@email.com,9563723880,Kochi,Kerala,Doctor,1040789,Premium,Verified,2018-05-11,BR1004
+CUST10078,Manish,Verma,M,2005-05-20,20,manish.verma992@email.com,9408839723,Patna,Bihar,Architect,1641549,Premium,Verified,2012-04-28,BR1010
+CUST10079,Arjun,Bhatt,M,1998-04-05,27,arjun.bhatt588@email.com,9342836476,Ahmedabad,Gujarat,Freelancer,883286,Retail,Verified,2023-12-12,BR1027
+CUST10080,Suresh,Chauhan,M,1978-12-29,47,suresh.chauhan186@email.com,9253815116,Bengaluru,Karnataka,Pharmacist,623993,Retail,Verified,2011-07-25,BR1005
+CUST10081,Gaurav,Chawla,M,1957-10-01,68,gaurav.chawla162@email.com,9497341481,Delhi,Delhi,Civil Engineer,694468,Retail,Verified,2022-09-24,BR1023
+CUST10082,Aryan,Verma,M,1968-12-16,57,aryan.verma498@email.com,9751842899,Pune,Maharashtra,Retired,1470642,Premium,Verified,2014-11-01,BR1024
+CUST10083,Karan,Chatterjee,M,1964-12-12,61,karan.chatterjee226@email.com,9524410834,Lucknow,Uttar Pradesh,Architect,2005061,Premium,Verified,2014-08-02,BR1021
+CUST10084,Kiara,Trivedi,F,1967-04-24,58,kiara.trivedi180@email.com,9238712095,Thiruvananthapuram,Kerala,Bank Employee,425812,Retail,Verified,2015-03-01,BR1008
+CUST10085,Diya,Bose,F,1958-10-18,67,diya.bose727@email.com,9787346882,Nagpur,Maharashtra,Freelancer,381644,Retail,Verified,2019-02-01,BR1000
+CUST10086,Rahul,Rao,M,1996-04-11,29,rahul.rao447@email.com,9732295732,Raipur,Chhattisgarh,Bank Employee,4276089,HNI,Verified,2018-11-17,BR1022
+CUST10087,Sunita,Kumar,F,1974-11-17,51,sunita.kumar523@email.com,9308202515,Chandigarh,Punjab,Consultant,835280,Retail,Verified,2024-06-23,BR1024
+CUST10088,Ishaan,Nair,M,1968-02-20,57,ishaan.nair975@email.com,9929839316,Jaipur,Rajasthan,Student,460295,Retail,Verified,2022-08-24,BR1006
+CUST10089,Kritika,Chauhan,F,2005-08-23,20,kritika.chauhan451@email.com,9173321814,Nashik,Maharashtra,Student,6565289,Corporate,Verified,2016-10-16,BR1020
+CUST10090,Nisha,Verma,F,1986-07-29,39,nisha.verma852@email.com,9408246619,Surat,Gujarat,Teacher,773866,Retail,Verified,2012-01-10,BR1002
+CUST10091,Kavya,Malhotra,F,2004-09-23,21,kavya.malhotra620@email.com,9610702777,Ranchi,Jharkhand,HR Manager,5658135,HNI,Verified,2011-05-22,BR1023
+CUST10092,Ira,Naidu,F,1985-10-23,40,ira.naidu450@email.com,9662714327,Ludhiana,Punjab,HR Manager,480941,Retail,Verified,2018-03-01,BR1002
+CUST10093,Aditi,Singh,F,1989-10-03,36,aditi.singh338@email.com,9201474984,Nagpur,Maharashtra,Data Analyst,354909,Retail,Verified,2016-05-16,BR1024
+CUST10094,Sunita,Mishra,F,1968-06-28,57,sunita.mishra133@email.com,9738920648,Chandigarh,Punjab,Teacher,448298,Retail,Verified,2018-06-13,BR1002
+CUST10095,Radha,Reddy,F,2002-03-23,23,radha.reddy317@email.com,9293555835,Delhi,Delhi,Business Owner,1658809,Premium,Verified,2020-11-27,BR1020
+CUST10096,Ishaan,Reddy,M,1968-11-25,57,ishaan.reddy39@email.com,9810741110,Delhi,Delhi,Lawyer,1964703,Premium,Verified,2023-11-11,BR1009
+CUST10097,Suresh,Bose,M,1968-11-02,57,suresh.bose421@email.com,9491163514,Pune,Maharashtra,Sales Manager,2412431,Premium,Pending,2023-09-11,BR1005
+CUST10098,Rekha,Desai,F,1995-04-11,30,rekha.desai473@email.com,9926178355,Ahmedabad,Gujarat,Civil Engineer,791798,Retail,Verified,2021-04-12,BR1017
+CUST10099,Aadhya,Pandey,F,1972-11-30,53,aadhya.pandey568@email.com,9210154881,Ranchi,Jharkhand,HR Manager,562147,Retail,Verified,2016-05-24,BR1019
+CUST10100,Varun,Rao,M,1979-06-22,46,varun.rao906@email.com,9475364113,Indore,Madhya Pradesh,Software Engineer,758723,Retail,Verified,2018-11-22,BR1028
+CUST10101,Anika,Bose,F,1962-04-28,63,anika.bose141@email.com,9141127742,Kochi,Kerala,Civil Engineer,403896,Retail,Pending,2020-08-06,BR1007
+CUST10102,Varun,Shah,M,1997-01-31,28,varun.shah856@email.com,9260545470,Indore,Madhya Pradesh,Data Analyst,383074,Retail,Pending,2023-08-28,BR1019
+CUST10103,Ira,Trivedi,F,1980-11-05,45,ira.trivedi114@email.com,9998386592,Ahmedabad,Gujarat,Student,550021,Retail,Verified,2010-05-15,BR1009
+CUST10104,Ashok,Reddy,M,1981-02-17,44,ashok.reddy681@email.com,9817490291,Nagpur,Maharashtra,Teacher,2096769,Premium,Verified,2018-02-02,BR1000
+CUST10105,Siddharth,Joshi,M,2000-07-07,25,siddharth.joshi383@email.com,9372354893,Ranchi,Jharkhand,Software Engineer,709420,Retail,Verified,2011-07-08,BR1016
+CUST10106,Anika,Desai,F,1964-04-19,61,anika.desai560@email.com,9463512350,Thiruvananthapuram,Kerala,Government Employee,1179781,Premium,Verified,2025-05-10,BR1018
+CUST10107,Preeti,Menon,F,1971-05-09,54,preeti.menon45@email.com,9949447049,Ranchi,Jharkhand,Business Owner,779911,Retail,Verified,2017-01-29,BR1004
+CUST10108,Divya,Bose,F,2003-09-20,22,divya.bose887@email.com,9804086195,Bhopal,Madhya Pradesh,Lawyer,500386,Retail,Verified,2018-04-03,BR1008
+CUST10109,Tanvi,Bose,F,1994-06-14,31,tanvi.bose947@email.com,9956084565,Amritsar,Punjab,HR Manager,495892,Retail,Verified,2011-11-08,BR1012
+CUST10110,Diya,Chatterjee,F,1971-03-11,54,diya.chatterjee457@email.com,9747060047,Patna,Bihar,Freelancer,383958,Retail,Verified,2019-12-16,BR1009
+CUST10111,Kavya,Verma,F,1986-08-18,39,kavya.verma526@email.com,9960170255,Visakhapatnam,Andhra Pradesh,Government Employee,360144,Retail,Pending,2013-03-15,BR1013
+CUST10112,Ananya,Reddy,F,1961-01-12,64,ananya.reddy696@email.com,9583100677,Ahmedabad,Gujarat,Consultant,1702904,Premium,Verified,2011-09-22,BR1024
+CUST10113,Siddharth,Agarwal,M,1990-09-16,35,siddharth.agarwal531@email.com,9515524530,Chandigarh,Punjab,Data Analyst,418959,Retail,Verified,2015-11-03,BR1020
+CUST10114,Kiara,Kapoor,F,1980-08-14,45,kiara.kapoor463@email.com,9285388355,Ludhiana,Punjab,Retired,3984774,Corporate,Rejected,2025-04-18,BR1029
+CUST10115,Kritika,Agarwal,F,1960-10-28,65,kritika.agarwal521@email.com,9340777602,Patna,Bihar,Doctor,614527,Retail,Rejected,2013-02-11,BR1017
+CUST10116,Naveen,Menon,M,1957-05-11,68,naveen.menon68@email.com,9432098383,Kochi,Kerala,Bank Employee,790110,Retail,Rejected,2020-09-26,BR1017
+CUST10117,Rekha,Chatterjee,F,1961-08-13,64,rekha.chatterjee132@email.com,9990189659,Hyderabad,Telangana,Data Analyst,1876924,Premium,Verified,2014-01-30,BR1010
+CUST10118,Amit,Pillai,M,1959-12-21,66,amit.pillai958@email.com,9861639583,Raipur,Chhattisgarh,Sales Manager,618897,Retail,Verified,2021-08-21,BR1003
+CUST10119,Sonal,Iyer,F,1977-06-25,48,sonal.iyer96@email.com,9639633807,Kolkata,West Bengal,Government Employee,19400552,Corporate,Verified,2023-01-09,BR1020
+CUST10120,Reyansh,Bhatt,M,1985-04-16,40,reyansh.bhatt667@email.com,9326353775,Raipur,Chhattisgarh,Pharmacist,329751,Retail,Verified,2024-05-01,BR1029
+CUST10121,Nikhil,Saxena,M,2003-12-12,22,nikhil.saxena465@email.com,9178354184,Lucknow,Uttar Pradesh,Business Analyst,11480224,Corporate,Verified,2019-04-28,BR1020
+CUST10122,Kavya,Gupta,F,1985-07-09,40,kavya.gupta134@email.com,9916757816,Visakhapatnam,Andhra Pradesh,Consultant,634827,Retail,Verified,2012-05-19,BR1004
+CUST10123,Anika,Das,F,1965-12-28,60,anika.das885@email.com,9760756497,Jaipur,Rajasthan,Freelancer,401514,Retail,Verified,2013-08-01,BR1014
+CUST10124,Aditi,Malhotra,F,1983-01-21,42,aditi.malhotra510@email.com,9124885365,Kolkata,West Bengal,Teacher,839728,Retail,Pending,2021-05-03,BR1024
+CUST10125,Anika,Gupta,F,1986-08-29,39,anika.gupta868@email.com,9215424112,Mumbai,Maharashtra,Freelancer,793446,Retail,Verified,2015-12-07,BR1001
+CUST10126,Rekha,Bose,F,1987-10-31,38,rekha.bose76@email.com,9514838889,Mumbai,Maharashtra,HR Manager,889107,Retail,Verified,2022-05-02,BR1012
+CUST10127,Radha,Kapoor,F,1965-08-29,60,radha.kapoor204@email.com,9746889670,Hyderabad,Telangana,HR Manager,655556,Retail,Verified,2010-11-26,BR1003
+CUST10128,Vivaan,Reddy,M,1984-11-17,41,vivaan.reddy336@email.com,9758276886,Ranchi,Jharkhand,Lawyer,456175,Retail,Verified,2023-10-30,BR1015
+CUST10129,Nisha,Kumar,F,2000-07-06,25,nisha.kumar378@email.com,9455665802,Raipur,Chhattisgarh,Doctor,890268,Retail,Rejected,2023-02-03,BR1016
+CUST10130,Lakshmi,Saxena,F,1957-05-23,68,lakshmi.saxena175@email.com,9662890182,Visakhapatnam,Andhra Pradesh,Architect,538596,Retail,Verified,2018-07-12,BR1015
+CUST10131,Ajay,Bhatt,M,1976-09-23,49,ajay.bhatt322@email.com,9549661921,Mumbai,Maharashtra,Chartered Accountant,2817717,HNI,Verified,2014-07-29,BR1018
+CUST10132,Divya,Trivedi,F,1997-04-23,28,divya.trivedi213@email.com,9702247585,Dehradun,Uttarakhand,Lawyer,2380118,Premium,Rejected,2020-09-23,BR1027
+CUST10133,Priya,Rao,F,1996-03-28,29,priya.rao197@email.com,9364697908,Varanasi,Uttar Pradesh,Marketing Executive,671496,Retail,Verified,2015-01-17,BR1017
+CUST10134,Rekha,Singh,F,1973-08-06,52,rekha.singh295@email.com,9230861323,Ludhiana,Punjab,Pharmacist,803110,Retail,Verified,2018-07-08,BR1022
+CUST10135,Radha,Agarwal,F,1968-02-21,57,radha.agarwal766@email.com,9614407444,Lucknow,Uttar Pradesh,Business Owner,382868,Retail,Verified,2022-01-30,BR1001
+CUST10136,Aditi,Joshi,F,1979-05-15,46,aditi.joshi232@email.com,9784987769,Hyderabad,Telangana,Sales Manager,1408472,Premium,Verified,2019-04-09,BR1003
+CUST10137,Preeti,Menon,F,1964-01-08,61,preeti.menon489@email.com,9798510601,Vadodara,Gujarat,Business Owner,877086,Retail,Verified,2016-06-11,BR1024
+CUST10138,Isha,Chawla,F,1960-04-22,65,isha.chawla428@email.com,9999371401,Varanasi,Uttar Pradesh,Government Employee,543500,Retail,Pending,2010-10-25,BR1024
+CUST10139,Lakshmi,Menon,F,1971-09-19,54,lakshmi.menon582@email.com,9747233283,Varanasi,Uttar Pradesh,Doctor,11512381,Corporate,Pending,2017-07-07,BR1023
+CUST10140,Kavya,Chawla,F,2003-09-28,22,kavya.chawla198@email.com,9968457290,Surat,Gujarat,Doctor,10352086,HNI,Verified,2020-04-17,BR1015
+CUST10141,Preeti,Rao,F,1956-04-06,69,preeti.rao626@email.com,9785826598,Mysuru,Karnataka,Bank Employee,2314322,Premium,Verified,2021-07-23,BR1010
+CUST10142,Diya,Bose,F,1963-07-23,62,diya.bose242@email.com,9579678614,Pune,Maharashtra,Marketing Executive,560096,Retail,Pending,2016-10-09,BR1004
+CUST10143,Rohan,Chawla,M,1987-04-04,38,rohan.chawla416@email.com,9836665942,Ludhiana,Punjab,HR Manager,423967,Retail,Pending,2025-10-12,BR1007
+CUST10144,Preeti,Nair,F,1981-06-20,44,preeti.nair766@email.com,9750407244,Kochi,Kerala,Consultant,440057,Retail,Verified,2022-04-27,BR1019
+CUST10145,Rekha,Joshi,F,1974-08-05,51,rekha.joshi721@email.com,9488463544,Thiruvananthapuram,Kerala,Teacher,2002068,Premium,Pending,2012-07-08,BR1007
+CUST10146,Ajay,Joshi,M,2000-05-07,25,ajay.joshi120@email.com,9830461452,Kolkata,West Bengal,Business Owner,472529,Retail,Verified,2020-12-18,BR1018
+CUST10147,Aryan,Pillai,M,1994-12-19,31,aryan.pillai573@email.com,9596474925,Ranchi,Jharkhand,Civil Engineer,838179,Retail,Verified,2018-11-18,BR1001
+CUST10148,Radha,Sharma,F,1974-07-20,51,radha.sharma62@email.com,9174108740,Guwahati,Assam,Student,661264,Retail,Verified,2019-03-04,BR1002
+CUST10149,Varun,Reddy,M,1992-09-17,33,varun.reddy137@email.com,9801726890,Kochi,Kerala,Consultant,695833,Retail,Verified,2022-01-19,BR1028
+CUST10150,Divya,Reddy,F,1974-12-24,51,divya.reddy545@email.com,9507245006,Raipur,Chhattisgarh,Sales Manager,1870990,Premium,Verified,2017-10-06,BR1000
+CUST10151,Rohan,Gupta,M,1965-02-14,60,rohan.gupta104@email.com,9737742679,Mumbai,Maharashtra,Business Analyst,1404714,Premium,Verified,2025-01-27,BR1025
+CUST10152,Ishaan,Desai,M,1958-12-20,67,ishaan.desai516@email.com,9410594268,Coimbatore,Tamil Nadu,Sales Manager,527823,Retail,Verified,2022-12-03,BR1014
+CUST10153,Nisha,Kapoor,F,1983-10-08,42,nisha.kapoor282@email.com,9165452764,Ahmedabad,Gujarat,Data Analyst,9438389,HNI,Pending,2013-12-05,BR1009
+CUST10154,Shreya,Menon,F,1959-03-17,66,shreya.menon153@email.com,9422002819,Kochi,Kerala,Bank Employee,1568435,Premium,Verified,2022-01-24,BR1020
+CUST10155,Anika,Mishra,F,1975-03-21,50,anika.mishra992@email.com,9547221915,Lucknow,Uttar Pradesh,Data Analyst,1020847,Premium,Verified,2018-09-17,BR1027
+CUST10156,Rohan,Gupta,M,1984-08-18,41,rohan.gupta53@email.com,9388258432,Nashik,Maharashtra,Bank Employee,11486474,HNI,Verified,2023-07-11,BR1002
+CUST10157,Pranav,Iyer,M,1971-11-18,54,pranav.iyer891@email.com,9457517705,Ranchi,Jharkhand,Civil Engineer,885997,Retail,Pending,2010-05-06,BR1024
+CUST10158,Yash,Gupta,M,1965-07-11,60,yash.gupta938@email.com,9356979659,Mysuru,Karnataka,Data Analyst,554377,Retail,Verified,2016-05-07,BR1024
+CUST10159,Kavya,Joshi,F,1987-03-26,38,kavya.joshi780@email.com,9443847870,Lucknow,Uttar Pradesh,Business Owner,821433,Retail,Verified,2019-04-14,BR1008
+CUST10160,Anil,Mishra,M,1974-11-07,51,anil.mishra157@email.com,9310659326,Mysuru,Karnataka,Lawyer,880189,Retail,Verified,2022-10-12,BR1004
+CUST10161,Nikhil,Joshi,M,1985-04-14,40,nikhil.joshi174@email.com,9250279322,Jaipur,Rajasthan,Data Analyst,1866429,Premium,Verified,2022-02-28,BR1024
+CUST10162,Siddharth,Verma,M,1961-09-01,64,siddharth.verma70@email.com,9859317542,Raipur,Chhattisgarh,Chartered Accountant,306693,Retail,Verified,2021-05-05,BR1021
+CUST10163,Neha,Verma,F,1998-05-08,27,neha.verma18@email.com,9668457864,Vadodara,Gujarat,Marketing Executive,858065,Retail,Verified,2016-06-06,BR1015
+CUST10164,Siddharth,Pandey,M,1993-08-18,32,siddharth.pandey197@email.com,9765484610,Ranchi,Jharkhand,HR Manager,400992,Retail,Verified,2017-12-13,BR1029
+CUST10165,Lakshmi,Bose,F,1962-02-02,63,lakshmi.bose701@email.com,9989124880,Kochi,Kerala,Teacher,555021,Retail,Verified,2024-07-29,BR1012
+CUST10166,Aditya,Bose,M,1989-01-09,36,aditya.bose512@email.com,9565906941,Coimbatore,Tamil Nadu,Lawyer,309909,Retail,Verified,2012-02-21,BR1017
+CUST10167,Ishaan,Gupta,M,2005-11-06,20,ishaan.gupta578@email.com,9806639422,Bhopal,Madhya Pradesh,Business Analyst,377959,Retail,Verified,2017-01-20,BR1008
+CUST10168,Krishna,Malhotra,M,1967-12-08,58,krishna.malhotra578@email.com,9358205053,Thiruvananthapuram,Kerala,Pharmacist,1061350,Premium,Verified,2018-09-23,BR1026
+CUST10169,Pooja,Trivedi,F,1967-07-22,58,pooja.trivedi101@email.com,9569319938,Ranchi,Jharkhand,Sales Manager,2463336,Premium,Verified,2017-08-22,BR1022
+CUST10170,Rekha,Kumar,F,1957-08-28,68,rekha.kumar567@email.com,9503111666,Nashik,Maharashtra,Freelancer,1928871,Premium,Verified,2023-02-21,BR1008
+CUST10171,Diya,Trivedi,F,1981-07-01,44,diya.trivedi729@email.com,9941695782,Ranchi,Jharkhand,Chartered Accountant,1461979,Premium,Verified,2017-02-07,BR1007
+CUST10172,Ira,Iyer,F,1955-06-20,70,ira.iyer192@email.com,9562760731,Lucknow,Uttar Pradesh,Retired,582870,Retail,Verified,2021-06-29,BR1014
+CUST10173,Ira,Sharma,F,1963-01-15,62,ira.sharma424@email.com,9516396603,Kochi,Kerala,Teacher,640189,Retail,Verified,2022-07-20,BR1017
+CUST10174,Anil,Pillai,M,1970-03-19,55,anil.pillai150@email.com,9167932588,Vadodara,Gujarat,Government Employee,581981,Retail,Verified,2019-06-12,BR1012
+CUST10175,Meera,Naidu,F,1961-11-25,64,meera.naidu110@email.com,9245480775,Kochi,Kerala,Civil Engineer,5780755,HNI,Verified,2018-11-16,BR1008
+CUST10176,Radha,Kapoor,F,1989-01-30,36,radha.kapoor329@email.com,9747693166,Ranchi,Jharkhand,Business Owner,650996,Retail,Verified,2013-12-26,BR1027
+CUST10177,Priya,Singh,F,1999-01-19,26,priya.singh117@email.com,9705429879,Guwahati,Assam,Business Owner,694322,Retail,Verified,2022-03-28,BR1025
+CUST10178,Deepak,Trivedi,M,2004-05-08,21,deepak.trivedi839@email.com,9954330018,Bengaluru,Karnataka,Freelancer,519832,Retail,Verified,2013-02-14,BR1023
+CUST10179,Anika,Patel,F,1968-10-29,57,anika.patel548@email.com,9643971182,Ludhiana,Punjab,Freelancer,1841762,Premium,Verified,2018-01-24,BR1013
+CUST10180,Vihaan,Trivedi,M,1977-04-09,48,vihaan.trivedi989@email.com,9954946593,Vadodara,Gujarat,Freelancer,346448,Retail,Verified,2012-03-18,BR1021
+CUST10181,Anika,Pillai,F,2001-07-17,24,anika.pillai475@email.com,9929296154,Patna,Bihar,Pharmacist,1834866,Premium,Verified,2013-05-19,BR1018
+CUST10182,Saanvi,Menon,F,1964-05-18,61,saanvi.menon320@email.com,9468365044,Lucknow,Uttar Pradesh,Retired,4876916,HNI,Verified,2021-09-08,BR1013
+CUST10183,Neha,Menon,F,1963-10-04,62,neha.menon830@email.com,9863193132,Indore,Madhya Pradesh,Doctor,1040875,Premium,Verified,2017-09-11,BR1023
+CUST10184,Deepak,Naidu,M,1969-09-29,56,deepak.naidu574@email.com,9557810637,Varanasi,Uttar Pradesh,Retired,482927,Retail,Verified,2019-02-01,BR1023
+CUST10185,Reyansh,Chawla,M,1993-10-08,32,reyansh.chawla5@email.com,9856704108,Coimbatore,Tamil Nadu,Business Owner,1842828,Premium,Verified,2025-10-14,BR1000
+CUST10186,Anil,Nair,M,2003-03-02,22,anil.nair541@email.com,9786237617,Pune,Maharashtra,Lawyer,779776,Retail,Verified,2023-09-17,BR1011
+CUST10187,Nisha,Nair,F,1986-03-19,39,nisha.nair689@email.com,9243825321,Kochi,Kerala,Lawyer,480908,Retail,Verified,2016-11-06,BR1027
+CUST10188,Reyansh,Agarwal,M,1967-09-07,58,reyansh.agarwal191@email.com,9622558165,Surat,Gujarat,Data Analyst,444564,Retail,Verified,2024-06-21,BR1012
+CUST10189,Manish,Rao,M,1998-12-05,27,manish.rao975@email.com,9110290140,Lucknow,Uttar Pradesh,Student,772908,Retail,Verified,2018-08-12,BR1004
+CUST10190,Sneha,Bhatt,F,1999-02-11,26,sneha.bhatt815@email.com,9917178325,Nagpur,Maharashtra,Sales Manager,1250756,Premium,Verified,2016-03-01,BR1022
+CUST10191,Manish,Singh,M,1970-02-02,55,manish.singh587@email.com,9222628457,Thiruvananthapuram,Kerala,Marketing Executive,819373,Retail,Verified,2018-03-25,BR1014
+CUST10192,Varun,Desai,M,1994-08-06,31,varun.desai896@email.com,9134607126,Patna,Bihar,Retired,11489454,Corporate,Verified,2011-12-14,BR1006
+CUST10193,Sonal,Nair,F,1976-04-04,49,sonal.nair631@email.com,9249502403,Kolkata,West Bengal,Business Owner,2390560,Premium,Verified,2011-05-02,BR1025
+CUST10194,Shreya,Patel,F,2003-05-03,22,shreya.patel922@email.com,9829392084,Pune,Maharashtra,Doctor,18760902,Corporate,Verified,2019-03-26,BR1010
+CUST10195,Rohan,Mishra,M,1966-05-20,59,rohan.mishra780@email.com,9826101325,Ludhiana,Punjab,Bank Employee,453347,Retail,Verified,2022-12-14,BR1027
+CUST10196,Anjali,Chatterjee,F,1988-08-28,37,anjali.chatterjee712@email.com,9496287154,Indore,Madhya Pradesh,Retired,1744840,Premium,Pending,2017-05-05,BR1002
+CUST10197,Pranav,Trivedi,M,1963-05-11,62,pranav.trivedi224@email.com,9561325766,Mysuru,Karnataka,Business Owner,1032815,Premium,Verified,2017-03-29,BR1014
+CUST10198,Priya,Joshi,F,1966-09-19,59,priya.joshi102@email.com,9772355141,Guwahati,Assam,Retired,660437,Retail,Verified,2013-07-18,BR1027
+CUST10199,Kavya,Sharma,F,1993-05-19,32,kavya.sharma671@email.com,9487014547,Kolkata,West Bengal,Marketing Executive,7097284,HNI,Verified,2024-11-26,BR1022
+CUST10200,Vivaan,Bose,M,1982-05-29,43,vivaan.bose2@email.com,9329159242,Mysuru,Karnataka,Student,2274653,Premium,Verified,2023-04-26,BR1022
+CUST10201,Siddharth,Bhatt,M,1994-12-05,31,siddharth.bhatt73@email.com,9345829826,Bengaluru,Karnataka,Bank Employee,1785657,Premium,Verified,2012-04-19,BR1000
+CUST10202,Rahul,Agarwal,M,1981-11-05,44,rahul.agarwal544@email.com,9704829337,Hyderabad,Telangana,Software Engineer,2245483,Premium,Verified,2013-09-06,BR1012
+CUST10203,Neha,Desai,F,1974-02-11,51,neha.desai89@email.com,9207873599,Nashik,Maharashtra,Chartered Accountant,731709,Retail,Verified,2023-03-23,BR1023
+CUST10204,Neha,Chatterjee,F,1983-03-20,42,neha.chatterjee798@email.com,9841393046,Ranchi,Jharkhand,Software Engineer,388341,Retail,Verified,2024-10-07,BR1004
+CUST10205,Kiara,Pillai,F,2000-09-17,25,kiara.pillai116@email.com,9358859561,Kolkata,West Bengal,Student,357219,Retail,Verified,2011-08-05,BR1023
+CUST10206,Karan,Chauhan,M,1983-05-24,42,karan.chauhan700@email.com,9285510711,Hyderabad,Telangana,Student,8630604,HNI,Pending,2011-08-21,BR1012
+CUST10207,Anil,Iyer,M,1956-03-27,69,anil.iyer644@email.com,9865179645,Jaipur,Rajasthan,HR Manager,363406,Retail,Verified,2019-07-02,BR1006
+CUST10208,Diya,Chawla,F,2003-02-20,22,diya.chawla944@email.com,9318181642,Patna,Bihar,Chartered Accountant,387657,Retail,Verified,2018-10-06,BR1019
+CUST10209,Kabir,Shah,M,1994-04-01,31,kabir.shah465@email.com,9757448675,Mysuru,Karnataka,Architect,556355,Retail,Verified,2024-12-09,BR1027
+CUST10210,Vihaan,Sharma,M,1967-04-24,58,vihaan.sharma171@email.com,9499291766,Ludhiana,Punjab,Chartered Accountant,663546,Retail,Verified,2016-01-11,BR1000
+CUST10211,Varun,Saxena,M,1957-08-19,68,varun.saxena509@email.com,9588764892,Chandigarh,Punjab,HR Manager,849300,Retail,Verified,2021-03-16,BR1025
+CUST10212,Karan,Rao,M,1977-11-20,48,karan.rao46@email.com,9113194223,Thiruvananthapuram,Kerala,Sales Manager,11036666,HNI,Verified,2018-03-01,BR1003
+CUST10213,Aditi,Reddy,F,1971-01-21,54,aditi.reddy427@email.com,9873403266,Varanasi,Uttar Pradesh,Lawyer,739740,Retail,Verified,2011-10-01,BR1027
+CUST10214,Ira,Pillai,F,1959-09-22,66,ira.pillai887@email.com,9403124688,Pune,Maharashtra,Civil Engineer,1740801,Premium,Verified,2022-05-28,BR1007
+CUST10215,Saanvi,Agarwal,F,1973-01-01,52,saanvi.agarwal792@email.com,9933101205,Lucknow,Uttar Pradesh,Business Owner,1872925,Premium,Verified,2022-04-05,BR1018
+CUST10216,Arjun,Sharma,M,1991-10-15,34,arjun.sharma870@email.com,9892510222,Bengaluru,Karnataka,Civil Engineer,310060,Retail,Verified,2021-11-19,BR1007
+CUST10217,Amit,Menon,M,1960-05-16,65,amit.menon718@email.com,9499960213,Hyderabad,Telangana,Retired,346032,Retail,Rejected,2011-11-27,BR1022
+CUST10218,Siddharth,Reddy,M,1990-05-19,35,siddharth.reddy299@email.com,9380236885,Delhi,Delhi,Lawyer,756112,Retail,Pending,2018-10-25,BR1018
+CUST10219,Priya,Das,F,1979-05-26,46,priya.das109@email.com,9276496293,Ahmedabad,Gujarat,Retired,4328261,HNI,Verified,2019-02-13,BR1002
+CUST10220,Manish,Agarwal,M,1973-08-17,52,manish.agarwal847@email.com,9856671023,Indore,Madhya Pradesh,Architect,425738,Retail,Verified,2017-05-09,BR1009
+CUST10221,Aditya,Shah,M,1977-04-08,48,aditya.shah975@email.com,9534212844,Kochi,Kerala,Retired,613357,Retail,Verified,2022-05-04,BR1012
+CUST10222,Vihaan,Das,M,1964-02-22,61,vihaan.das203@email.com,9984412594,Ranchi,Jharkhand,Bank Employee,312537,Retail,Verified,2024-02-20,BR1025
+CUST10223,Anil,Malhotra,M,1978-03-22,47,anil.malhotra95@email.com,9990514408,Varanasi,Uttar Pradesh,Lawyer,367603,Retail,Verified,2020-05-04,BR1026
+CUST10224,Reyansh,Chauhan,M,1993-11-10,32,reyansh.chauhan363@email.com,9330549659,Raipur,Chhattisgarh,Government Employee,330914,Retail,Verified,2020-01-02,BR1023
+CUST10225,Vivaan,Kapoor,M,1977-01-18,48,vivaan.kapoor287@email.com,9511259527,Nashik,Maharashtra,Chartered Accountant,877438,Retail,Verified,2024-05-31,BR1009
+CUST10226,Rajesh,Naidu,M,2003-10-10,22,rajesh.naidu353@email.com,9707363258,Ranchi,Jharkhand,HR Manager,17763144,Corporate,Verified,2016-01-25,BR1000
+CUST10227,Aarav,Kumar,M,1974-08-25,51,aarav.kumar367@email.com,9923390510,Bengaluru,Karnataka,Pharmacist,1022875,Premium,Rejected,2013-07-31,BR1028
+CUST10228,Ishaan,Bhatt,M,1976-08-20,49,ishaan.bhatt958@email.com,9286521875,Jaipur,Rajasthan,Government Employee,1360140,Premium,Verified,2017-02-18,BR1017
+CUST10229,Aditi,Malhotra,F,1957-07-13,68,aditi.malhotra857@email.com,9970161616,Ludhiana,Punjab,Student,895225,Retail,Verified,2013-12-09,BR1022
+CUST10230,Ananya,Iyer,F,1960-01-15,65,ananya.iyer940@email.com,9759422189,Ahmedabad,Gujarat,Business Owner,852021,Retail,Verified,2017-08-23,BR1019
+CUST10231,Yash,Naidu,M,1984-01-12,41,yash.naidu984@email.com,9177880216,Mumbai,Maharashtra,Consultant,448533,Retail,Verified,2024-11-07,BR1000
+CUST10232,Nisha,Nair,F,1985-03-12,40,nisha.nair665@email.com,9440680449,Lucknow,Uttar Pradesh,Government Employee,465154,Retail,Verified,2022-08-09,BR1010
+CUST10233,Anika,Bhatt,F,1970-09-24,55,anika.bhatt972@email.com,9853775825,Coimbatore,Tamil Nadu,Pharmacist,1167069,Premium,Verified,2022-09-23,BR1009
+CUST10234,Reyansh,Kapoor,M,1983-07-20,42,reyansh.kapoor960@email.com,9632774653,Varanasi,Uttar Pradesh,Chartered Accountant,4993359,Corporate,Verified,2011-09-30,BR1025
+CUST10235,Karan,Kumar,M,1970-01-23,55,karan.kumar215@email.com,9367942460,Nashik,Maharashtra,Teacher,10399052,Corporate,Verified,2012-06-04,BR1028
+CUST10236,Vivaan,Bose,M,1994-04-25,31,vivaan.bose560@email.com,9503026384,Mysuru,Karnataka,Doctor,13285362,Corporate,Verified,2022-12-19,BR1013
+CUST10237,Reyansh,Das,M,1961-08-12,64,reyansh.das76@email.com,9467013765,Ranchi,Jharkhand,Government Employee,321053,Retail,Verified,2013-08-11,BR1027
+CUST10238,Manish,Saxena,M,1963-05-09,62,manish.saxena966@email.com,9801835431,Chandigarh,Punjab,Government Employee,15972809,Corporate,Verified,2019-09-27,BR1019
+CUST10239,Vivaan,Nair,M,1984-09-14,41,vivaan.nair677@email.com,9402283096,Kolkata,West Bengal,Civil Engineer,881028,Retail,Verified,2011-02-11,BR1006
+CUST10240,Nisha,Joshi,F,1999-01-17,26,nisha.joshi205@email.com,9204138894,Hyderabad,Telangana,Software Engineer,748377,Retail,Verified,2024-04-25,BR1001
+CUST10241,Diya,Menon,F,1965-05-12,60,diya.menon658@email.com,9684250873,Lucknow,Uttar Pradesh,Bank Employee,812855,Retail,Verified,2018-07-22,BR1025
+CUST10242,Aadhya,Das,F,1959-01-02,66,aadhya.das155@email.com,9907706333,Jaipur,Rajasthan,Doctor,537232,Retail,Verified,2017-09-17,BR1014
+CUST10243,Rekha,Malhotra,F,1975-05-31,50,rekha.malhotra587@email.com,9353018691,Patna,Bihar,Student,1777936,Premium,Verified,2018-11-09,BR1001
+CUST10244,Siddharth,Malhotra,M,2001-05-14,24,siddharth.malhotra972@email.com,9279491823,Ranchi,Jharkhand,Business Owner,1152250,Premium,Verified,2012-10-30,BR1018
+CUST10245,Amit,Iyer,M,1994-01-22,31,amit.iyer398@email.com,9697391512,Kolkata,West Bengal,Bank Employee,1570564,Premium,Verified,2016-03-12,BR1026
+CUST10246,Aditi,Mishra,F,1956-02-10,69,aditi.mishra154@email.com,9259128258,Ranchi,Jharkhand,Pharmacist,1779953,Premium,Verified,2012-03-31,BR1022
+CUST10247,Anil,Trivedi,M,1964-01-23,61,anil.trivedi671@email.com,9621392697,Ranchi,Jharkhand,Pharmacist,6931478,HNI,Verified,2010-11-03,BR1009
+CUST10248,Rohan,Bose,M,1967-11-27,58,rohan.bose708@email.com,9355098831,Visakhapatnam,Andhra Pradesh,Business Analyst,981333,Premium,Verified,2016-01-10,BR1019
+CUST10249,Saanvi,Kumar,F,1982-03-10,43,saanvi.kumar998@email.com,9898567178,Lucknow,Uttar Pradesh,Retired,1378062,Premium,Verified,2017-03-13,BR1008
+CUST10250,Sunita,Chatterjee,F,1963-01-04,62,sunita.chatterjee889@email.com,9501483027,Kolkata,West Bengal,Business Analyst,726949,Retail,Verified,2013-07-26,BR1014
+CUST10251,Kabir,Shah,M,2000-06-19,25,kabir.shah198@email.com,9994351711,Coimbatore,Tamil Nadu,Business Owner,2092593,Premium,Verified,2015-08-06,BR1004
+CUST10252,Vikram,Verma,M,1987-05-01,38,vikram.verma698@email.com,9132816979,Ludhiana,Punjab,Sales Manager,786768,Retail,Verified,2023-04-29,BR1006
+CUST10253,Aadhya,Mishra,F,1997-07-30,28,aadhya.mishra29@email.com,9515071728,Guwahati,Assam,Business Analyst,471456,Retail,Verified,2022-11-01,BR1017
+CUST10254,Pranav,Mehta,M,1975-03-13,50,pranav.mehta486@email.com,9242071170,Vadodara,Gujarat,Government Employee,729399,Retail,Verified,2010-03-11,BR1006
+CUST10255,Rohan,Kapoor,M,1982-05-28,43,rohan.kapoor259@email.com,9334300190,Ludhiana,Punjab,Retired,1689527,Premium,Verified,2021-09-05,BR1022
+CUST10256,Nisha,Nair,F,1955-08-29,70,nisha.nair701@email.com,9216076355,Surat,Gujarat,Student,11515190,Corporate,Verified,2016-03-14,BR1021
+CUST10257,Sonal,Patel,F,1978-06-06,47,sonal.patel784@email.com,9358022386,Nashik,Maharashtra,Business Analyst,18857492,Corporate,Verified,2023-06-17,BR1022
+CUST10258,Kritika,Kumar,F,1967-07-22,58,kritika.kumar398@email.com,9891060070,Mysuru,Karnataka,Business Analyst,1444057,Premium,Verified,2022-10-31,BR1000
+CUST10259,Rahul,Desai,M,1974-12-13,51,rahul.desai308@email.com,9282521788,Vadodara,Gujarat,Data Analyst,2309011,Premium,Verified,2012-03-10,BR1017
+CUST10260,Myra,Desai,F,1978-03-16,47,myra.desai228@email.com,9481482646,Mysuru,Karnataka,Sales Manager,491961,Retail,Verified,2016-11-20,BR1025
+CUST10261,Lakshmi,Saxena,F,1984-09-21,41,lakshmi.saxena888@email.com,9781178315,Kochi,Kerala,Pharmacist,786288,Retail,Verified,2023-12-03,BR1008
+CUST10262,Nikhil,Saxena,M,1972-06-14,53,nikhil.saxena56@email.com,9261897130,Surat,Gujarat,Chartered Accountant,7505579,HNI,Rejected,2017-09-08,BR1003
+CUST10263,Nisha,Saxena,F,1996-01-19,29,nisha.saxena647@email.com,9289863614,Hyderabad,Telangana,Lawyer,10680250,HNI,Verified,2010-02-08,BR1010
+CUST10264,Riya,Gupta,F,1970-02-15,55,riya.gupta414@email.com,9560662565,Guwahati,Assam,Student,392318,Retail,Verified,2010-11-06,BR1024
+CUST10265,Gaurav,Agarwal,M,1956-04-06,69,gaurav.agarwal642@email.com,9887700486,Amritsar,Punjab,Sales Manager,1299669,Premium,Verified,2017-09-21,BR1010
+CUST10266,Myra,Nair,F,1989-05-30,36,myra.nair467@email.com,9881503560,Surat,Gujarat,HR Manager,368458,Retail,Verified,2017-07-30,BR1018
+CUST10267,Tanvi,Bhatt,F,1967-01-02,58,tanvi.bhatt234@email.com,9340863230,Chandigarh,Punjab,Chartered Accountant,497579,Retail,Verified,2010-06-29,BR1028
+CUST10268,Vihaan,Agarwal,M,1958-05-09,67,vihaan.agarwal678@email.com,9216085930,Coimbatore,Tamil Nadu,Software Engineer,2206809,Premium,Verified,2012-08-06,BR1028
+CUST10269,Kavya,Bose,F,1966-02-01,59,kavya.bose431@email.com,9810456933,Patna,Bihar,Doctor,460565,Retail,Verified,2016-01-21,BR1008
+CUST10270,Amit,Pandey,M,1964-05-30,61,amit.pandey204@email.com,9753910715,Surat,Gujarat,Business Owner,1139102,Premium,Verified,2021-09-25,BR1023
+CUST10271,Karan,Shah,M,1991-10-05,34,karan.shah241@email.com,9102939907,Lucknow,Uttar Pradesh,Software Engineer,820465,Retail,Verified,2012-06-23,BR1005
+CUST10272,Myra,Iyer,F,2000-11-27,25,myra.iyer304@email.com,9383602087,Delhi,Delhi,Retired,2251273,Premium,Verified,2013-12-02,BR1023
+CUST10273,Pranav,Singh,M,1987-04-26,38,pranav.singh873@email.com,9248599901,Ranchi,Jharkhand,Government Employee,421531,Retail,Verified,2019-10-26,BR1021
+CUST10274,Tanvi,Desai,F,1963-05-04,62,tanvi.desai279@email.com,9997335002,Kochi,Kerala,Bank Employee,419361,Retail,Verified,2020-09-22,BR1026
+CUST10275,Anjali,Saxena,F,1969-12-18,56,anjali.saxena934@email.com,9734313309,Chennai,Tamil Nadu,Student,1234277,Premium,Verified,2025-03-20,BR1004
+CUST10276,Aadhya,Kapoor,F,1989-01-25,36,aadhya.kapoor909@email.com,9541613113,Thiruvananthapuram,Kerala,Retired,1913092,Premium,Verified,2015-11-14,BR1011
+CUST10277,Saanvi,Shah,F,2002-01-31,23,saanvi.shah536@email.com,9838993835,Thiruvananthapuram,Kerala,Architect,892458,Retail,Verified,2024-11-03,BR1023
+CUST10278,Nikhil,Agarwal,M,1989-07-12,36,nikhil.agarwal870@email.com,9603895158,Hyderabad,Telangana,Student,924422,Premium,Verified,2011-09-06,BR1026
+CUST10279,Priya,Mehta,F,1984-09-07,41,priya.mehta837@email.com,9352329335,Jaipur,Rajasthan,Teacher,877236,Retail,Verified,2022-11-08,BR1001
+CUST10280,Diya,Mishra,F,1999-09-20,26,diya.mishra414@email.com,9542745150,Indore,Madhya Pradesh,Business Analyst,821533,Retail,Verified,2010-01-02,BR1010
+CUST10281,Naveen,Kapoor,M,1982-04-30,43,naveen.kapoor837@email.com,9339356496,Amritsar,Punjab,Retired,778368,Retail,Verified,2023-11-26,BR1016
+CUST10282,Preeti,Bhatt,F,1987-08-05,38,preeti.bhatt850@email.com,9780388507,Ludhiana,Punjab,Civil Engineer,532518,Retail,Verified,2018-05-21,BR1014
+CUST10283,Vivaan,Saxena,M,1969-09-23,56,vivaan.saxena193@email.com,9229649816,Bhopal,Madhya Pradesh,Bank Employee,1124315,Premium,Verified,2014-04-11,BR1004
+CUST10284,Ira,Trivedi,F,1992-03-08,33,ira.trivedi138@email.com,9635613177,Mumbai,Maharashtra,Software Engineer,1844777,Premium,Verified,2011-02-02,BR1029
+CUST10285,Radha,Malhotra,F,1998-04-29,27,radha.malhotra107@email.com,9515973568,Varanasi,Uttar Pradesh,Architect,2350847,Premium,Verified,2017-03-21,BR1016
+CUST10286,Sneha,Kapoor,F,1977-04-09,48,sneha.kapoor423@email.com,9746955700,Jaipur,Rajasthan,HR Manager,6136551,Corporate,Verified,2025-09-25,BR1012
+CUST10287,Preeti,Desai,F,2004-08-30,21,preeti.desai728@email.com,9798024936,Nashik,Maharashtra,Government Employee,604694,Retail,Verified,2025-07-28,BR1006
+CUST10288,Preeti,Nair,F,1986-08-08,39,preeti.nair899@email.com,9553533911,Patna,Bihar,Software Engineer,737757,Retail,Verified,2010-07-27,BR1015
+CUST10289,Myra,Verma,F,1960-01-29,65,myra.verma860@email.com,9166607238,Kolkata,West Bengal,Civil Engineer,1501077,Premium,Verified,2022-02-20,BR1008
+CUST10290,Karan,Pandey,M,1995-08-09,30,karan.pandey244@email.com,9648598641,Chennai,Tamil Nadu,Civil Engineer,11916558,HNI,Verified,2011-01-20,BR1019
+CUST10291,Pooja,Chatterjee,F,1983-01-19,42,pooja.chatterjee934@email.com,9780525215,Patna,Bihar,Consultant,563550,Retail,Verified,2022-04-05,BR1001
+CUST10292,Varun,Desai,M,1972-05-11,53,varun.desai123@email.com,9505013519,Lucknow,Uttar Pradesh,Business Analyst,378086,Retail,Verified,2022-06-26,BR1014
+CUST10293,Myra,Rao,F,1977-11-17,48,myra.rao612@email.com,9154605613,Bengaluru,Karnataka,Architect,462325,Retail,Verified,2016-10-03,BR1010
+CUST10294,Lakshmi,Malhotra,F,2004-05-10,21,lakshmi.malhotra534@email.com,9173203925,Kochi,Kerala,HR Manager,2001834,Premium,Verified,2022-03-07,BR1002
+CUST10295,Diya,Agarwal,F,1974-11-05,51,diya.agarwal974@email.com,9908157894,Amritsar,Punjab,Architect,1656648,Premium,Verified,2022-08-04,BR1006
+CUST10296,Vihaan,Bhatt,M,1986-01-15,39,vihaan.bhatt938@email.com,9954920307,Indore,Madhya Pradesh,Doctor,7884430,HNI,Verified,2022-02-12,BR1007
+CUST10297,Saanvi,Chauhan,F,2001-05-15,24,saanvi.chauhan304@email.com,9799573076,Raipur,Chhattisgarh,Business Owner,833447,Retail,Verified,2011-11-06,BR1024
+CUST10298,Reyansh,Trivedi,M,2003-04-07,22,reyansh.trivedi856@email.com,9211590567,Patna,Bihar,Business Owner,2305795,Premium,Verified,2025-10-05,BR1000
+CUST10299,Anjali,Pandey,F,1961-06-21,64,anjali.pandey90@email.com,9178649475,Mysuru,Karnataka,Business Analyst,781532,Retail,Verified,2015-08-26,BR1021
+CUST10300,Anil,Pandey,M,1975-06-04,50,anil.pandey324@email.com,9118136542,Varanasi,Uttar Pradesh,Bank Employee,773039,Retail,Verified,2021-12-30,BR1008
+CUST10301,Rajesh,Desai,M,1960-09-03,65,rajesh.desai297@email.com,9944918740,Thiruvananthapuram,Kerala,Civil Engineer,376115,Retail,Verified,2016-04-25,BR1023
+CUST10302,Pooja,Bose,F,1957-10-06,68,pooja.bose303@email.com,9780801356,Bhopal,Madhya Pradesh,Chartered Accountant,443006,Retail,Verified,2024-07-13,BR1005
+CUST10303,Saanvi,Joshi,F,2004-10-18,21,saanvi.joshi313@email.com,9325542573,Hyderabad,Telangana,Consultant,713224,Retail,Verified,2024-06-27,BR1003
+CUST10304,Reyansh,Rao,M,1974-10-22,51,reyansh.rao473@email.com,9792213989,Visakhapatnam,Andhra Pradesh,Data Analyst,420190,Retail,Verified,2025-01-24,BR1026
+CUST10305,Rohan,Nair,M,1972-09-16,53,rohan.nair103@email.com,9406163675,Mysuru,Karnataka,Architect,646922,Retail,Verified,2014-05-05,BR1018
+CUST10306,Meera,Das,F,1984-06-16,41,meera.das982@email.com,9559891563,Visakhapatnam,Andhra Pradesh,Government Employee,459797,Retail,Verified,2015-07-10,BR1021
+CUST10307,Ashok,Desai,M,1994-02-15,31,ashok.desai368@email.com,9931899691,Jaipur,Rajasthan,Civil Engineer,647668,Retail,Verified,2012-06-10,BR1026
+CUST10308,Rajesh,Kapoor,M,1962-05-10,63,rajesh.kapoor752@email.com,9772826911,Raipur,Chhattisgarh,Teacher,5795581,HNI,Verified,2010-06-02,BR1008
+CUST10309,Ajay,Malhotra,M,1991-05-07,34,ajay.malhotra916@email.com,9679473892,Thiruvananthapuram,Kerala,Student,338436,Retail,Verified,2013-05-02,BR1018
+CUST10310,Pooja,Mehta,F,1981-02-08,44,pooja.mehta11@email.com,9811545609,Hyderabad,Telangana,Sales Manager,394952,Retail,Verified,2023-10-10,BR1014
+CUST10311,Varun,Pillai,M,1967-08-05,58,varun.pillai962@email.com,9485253781,Indore,Madhya Pradesh,Business Analyst,893297,Retail,Verified,2020-12-08,BR1005
+CUST10312,Aditya,Patel,M,1988-02-22,37,aditya.patel940@email.com,9588169687,Ahmedabad,Gujarat,Business Analyst,1657600,Premium,Verified,2024-07-18,BR1001
+CUST10313,Ira,Shah,F,2001-10-10,24,ira.shah386@email.com,9801878526,Nashik,Maharashtra,Bank Employee,576106,Retail,Verified,2024-08-27,BR1026
+CUST10314,Siddharth,Patel,M,1988-10-05,37,siddharth.patel909@email.com,9748766605,Varanasi,Uttar Pradesh,Software Engineer,670040,Retail,Verified,2013-02-12,BR1007
+CUST10315,Aadhya,Mehta,F,1961-12-01,64,aadhya.mehta617@email.com,9870197919,Surat,Gujarat,Doctor,457538,Retail,Verified,2019-04-20,BR1020
+CUST10316,Sunita,Nair,F,1998-03-14,27,sunita.nair250@email.com,9146325879,Vadodara,Gujarat,Chartered Accountant,469078,Retail,Verified,2013-08-12,BR1015
+CUST10317,Rajesh,Pillai,M,1958-07-08,67,rajesh.pillai982@email.com,9535355406,Amritsar,Punjab,Architect,474421,Retail,Pending,2024-04-20,BR1018
+CUST10318,Aryan,Desai,M,1980-06-06,45,aryan.desai851@email.com,9541057551,Delhi,Delhi,Architect,794312,Retail,Verified,2023-01-26,BR1006
+CUST10319,Suresh,Bhatt,M,2000-10-29,25,suresh.bhatt388@email.com,9513886549,Jaipur,Rajasthan,Chartered Accountant,1850996,Premium,Verified,2014-07-16,BR1005
+CUST10320,Radha,Reddy,F,1963-08-22,62,radha.reddy96@email.com,9617802256,Pune,Maharashtra,Chartered Accountant,10944463,HNI,Pending,2022-02-04,BR1015
+CUST10321,Aryan,Trivedi,M,1993-09-17,32,aryan.trivedi235@email.com,9961463274,Surat,Gujarat,Student,345548,Retail,Verified,2018-07-21,BR1013
+CUST10322,Nisha,Naidu,F,1963-10-07,62,nisha.naidu419@email.com,9376815988,Nagpur,Maharashtra,Business Owner,543807,Retail,Verified,2010-02-28,BR1004
+CUST10323,Siddharth,Sharma,M,1988-08-23,37,siddharth.sharma159@email.com,9557490881,Nashik,Maharashtra,Pharmacist,1757411,Premium,Verified,2022-01-09,BR1006
+CUST10324,Nisha,Agarwal,F,1979-09-21,46,nisha.agarwal184@email.com,9497513146,Vadodara,Gujarat,Data Analyst,2057848,Premium,Verified,2015-09-10,BR1012
+CUST10325,Nisha,Agarwal,F,1990-09-19,35,nisha.agarwal802@email.com,9850879936,Mysuru,Karnataka,Government Employee,6354923,HNI,Verified,2021-05-27,BR1004
+CUST10326,Lakshmi,Kumar,F,2004-05-24,21,lakshmi.kumar824@email.com,9197805621,Visakhapatnam,Andhra Pradesh,Chartered Accountant,1237093,Premium,Verified,2023-06-19,BR1022
+CUST10327,Diya,Iyer,F,1978-08-08,47,diya.iyer629@email.com,9804562789,Ahmedabad,Gujarat,HR Manager,339589,Retail,Verified,2023-05-27,BR1011
+CUST10328,Varun,Pandey,M,1970-09-22,55,varun.pandey200@email.com,9136087763,Nashik,Maharashtra,Architect,511505,Retail,Verified,2025-08-31,BR1015
+CUST10329,Suresh,Rao,M,1958-03-27,67,suresh.rao362@email.com,9819044151,Kochi,Kerala,Bank Employee,1082123,Premium,Verified,2014-06-29,BR1007
+CUST10330,Gaurav,Shah,M,1961-02-26,64,gaurav.shah987@email.com,9975652436,Varanasi,Uttar Pradesh,Marketing Executive,886273,Retail,Verified,2014-05-13,BR1002
+CUST10331,Aditi,Bose,F,1955-06-02,70,aditi.bose302@email.com,9465035599,Jaipur,Rajasthan,Doctor,411636,Retail,Verified,2015-10-13,BR1005
+CUST10332,Preeti,Das,F,1988-10-30,37,preeti.das494@email.com,9224842139,Guwahati,Assam,Marketing Executive,1862275,Premium,Verified,2024-03-18,BR1015
+CUST10333,Deepak,Shah,M,1975-08-18,50,deepak.shah718@email.com,9993543297,Ranchi,Jharkhand,Marketing Executive,670248,Retail,Verified,2012-02-01,BR1010
+CUST10334,Kritika,Desai,F,1985-09-06,40,kritika.desai916@email.com,9716019237,Delhi,Delhi,Marketing Executive,8431383,HNI,Verified,2025-04-28,BR1017
+CUST10335,Nikhil,Desai,M,1972-11-29,53,nikhil.desai855@email.com,9368108429,Ahmedabad,Gujarat,Architect,578297,Retail,Verified,2012-05-23,BR1023
+CUST10336,Yash,Iyer,M,1999-03-14,26,yash.iyer636@email.com,9438676325,Visakhapatnam,Andhra Pradesh,Student,988633,Premium,Verified,2022-11-20,BR1000
+CUST10337,Meera,Rao,F,2000-11-08,25,meera.rao490@email.com,9680645164,Jaipur,Rajasthan,Business Analyst,434475,Retail,Verified,2018-10-31,BR1012
+CUST10338,Vikram,Nair,M,2001-06-28,24,vikram.nair595@email.com,9208177158,Indore,Madhya Pradesh,Lawyer,2313697,Premium,Verified,2015-10-29,BR1010
+CUST10339,Manish,Patel,M,1976-04-10,49,manish.patel435@email.com,9326057528,Jaipur,Rajasthan,Freelancer,18235944,Corporate,Verified,2018-05-08,BR1015
+CUST10340,Sonal,Bose,F,1980-02-01,45,sonal.bose569@email.com,9564091344,Indore,Madhya Pradesh,Bank Employee,539669,Retail,Verified,2013-05-10,BR1005
+CUST10341,Lakshmi,Sharma,F,1970-11-05,55,lakshmi.sharma308@email.com,9369481312,Nagpur,Maharashtra,Data Analyst,842121,Retail,Verified,2011-01-26,BR1015
+CUST10342,Ira,Shah,F,1969-08-27,56,ira.shah763@email.com,9459334721,Mumbai,Maharashtra,Marketing Executive,2220917,Premium,Verified,2022-07-27,BR1006
+CUST10343,Neha,Sharma,F,1991-12-10,34,neha.sharma800@email.com,9405596297,Chennai,Tamil Nadu,Consultant,11533495,HNI,Verified,2021-06-13,BR1011
+CUST10344,Rekha,Desai,F,1995-02-05,30,rekha.desai656@email.com,9967279679,Amritsar,Punjab,Lawyer,600441,Retail,Verified,2023-09-26,BR1002
+CUST10345,Sonal,Chauhan,F,1961-05-26,64,sonal.chauhan620@email.com,9792181541,Delhi,Delhi,Bank Employee,628709,Retail,Verified,2019-12-24,BR1005
+CUST10346,Sunita,Malhotra,F,2001-09-26,24,sunita.malhotra964@email.com,9898730065,Indore,Madhya Pradesh,Teacher,324223,Retail,Verified,2018-11-27,BR1013
+CUST10347,Vihaan,Iyer,M,1997-06-14,28,vihaan.iyer269@email.com,9763682156,Patna,Bihar,Chartered Accountant,716297,Retail,Verified,2018-09-29,BR1001
+CUST10348,Anika,Mehta,F,1980-06-29,45,anika.mehta680@email.com,9483155363,Indore,Madhya Pradesh,Lawyer,852329,Retail,Verified,2020-06-24,BR1020
+CUST10349,Shreya,Das,F,1967-02-14,58,shreya.das537@email.com,9786965530,Ludhiana,Punjab,Data Analyst,778720,Retail,Verified,2017-10-15,BR1017
+CUST10350,Shreya,Mehta,F,1963-01-13,62,shreya.mehta1@email.com,9661906534,Indore,Madhya Pradesh,Chartered Accountant,572427,Retail,Verified,2020-07-10,BR1009
+CUST10351,Ashok,Chauhan,M,1999-02-18,26,ashok.chauhan562@email.com,9501197060,Thiruvananthapuram,Kerala,Business Owner,751344,Retail,Verified,2022-07-29,BR1015
+CUST10352,Pooja,Mehta,F,1969-08-25,56,pooja.mehta433@email.com,9771435478,Ludhiana,Punjab,Sales Manager,1362616,Premium,Verified,2023-10-03,BR1023
+CUST10353,Isha,Chawla,F,2002-09-21,23,isha.chawla114@email.com,9783858343,Ranchi,Jharkhand,Retired,371789,Retail,Verified,2016-02-08,BR1008
+CUST10354,Kiara,Kumar,F,1956-09-27,69,kiara.kumar276@email.com,9234259822,Hyderabad,Telangana,Retired,10966193,Corporate,Verified,2015-03-23,BR1001
+CUST10355,Arjun,Sharma,M,1999-04-13,26,arjun.sharma339@email.com,9186138889,Kolkata,West Bengal,Chartered Accountant,822605,Retail,Verified,2018-10-20,BR1010
+CUST10356,Manish,Menon,M,1971-04-17,54,manish.menon395@email.com,9928096889,Kolkata,West Bengal,Retired,926457,Premium,Verified,2010-10-02,BR1028
+CUST10357,Vikram,Desai,M,1963-06-06,62,vikram.desai163@email.com,9775559969,Surat,Gujarat,Business Analyst,12340201,Corporate,Verified,2022-04-30,BR1021
+CUST10358,Rohan,Menon,M,1981-10-22,44,rohan.menon333@email.com,9116178827,Kolkata,West Bengal,Government Employee,6458850,HNI,Verified,2023-02-11,BR1011
+CUST10359,Sanjay,Naidu,M,1976-10-22,49,sanjay.naidu790@email.com,9196078316,Bengaluru,Karnataka,Sales Manager,798357,Retail,Verified,2012-01-19,BR1001
+CUST10360,Aditi,Trivedi,F,1960-05-21,65,aditi.trivedi239@email.com,9440096507,Mumbai,Maharashtra,Data Analyst,1125217,Premium,Verified,2017-10-16,BR1011
+CUST10361,Sunita,Gupta,F,1956-11-30,69,sunita.gupta724@email.com,9569762050,Ludhiana,Punjab,Data Analyst,441276,Retail,Verified,2025-08-20,BR1012
+CUST10362,Kiara,Malhotra,F,1971-09-29,54,kiara.malhotra71@email.com,9670304472,Patna,Bihar,Chartered Accountant,791147,Retail,Verified,2015-11-28,BR1011
+CUST10363,Kavya,Sharma,F,2000-05-23,25,kavya.sharma329@email.com,9874171682,Coimbatore,Tamil Nadu,Teacher,319629,Retail,Verified,2022-02-02,BR1023
+CUST10364,Kiara,Pillai,F,1999-08-21,26,kiara.pillai114@email.com,9203354415,Thiruvananthapuram,Kerala,HR Manager,596882,Retail,Verified,2010-12-25,BR1017
+CUST10365,Reyansh,Mishra,M,1957-10-21,68,reyansh.mishra539@email.com,9769983207,Kolkata,West Bengal,Pharmacist,403550,Retail,Verified,2018-03-21,BR1003
+CUST10366,Suresh,Shah,M,1961-05-11,64,suresh.shah370@email.com,9699169292,Bengaluru,Karnataka,Freelancer,10352730,HNI,Verified,2025-11-21,BR1029
+CUST10367,Ajay,Kapoor,M,1978-11-06,47,ajay.kapoor100@email.com,9208689641,Surat,Gujarat,Sales Manager,1063443,Premium,Verified,2014-04-02,BR1001
+CUST10368,Siddharth,Bhatt,M,1977-04-26,48,siddharth.bhatt765@email.com,9213294985,Guwahati,Assam,Pharmacist,11864063,HNI,Verified,2020-04-15,BR1020
+CUST10369,Tanvi,Nair,F,1969-12-19,56,tanvi.nair615@email.com,9575680693,Ranchi,Jharkhand,Consultant,829208,Retail,Pending,2022-05-04,BR1005
+CUST10370,Sonal,Agarwal,F,1991-12-29,34,sonal.agarwal220@email.com,9502720908,Thiruvananthapuram,Kerala,Data Analyst,639162,Retail,Pending,2015-09-13,BR1020
+CUST10371,Kavya,Das,F,1990-08-16,35,kavya.das139@email.com,9424100009,Bengaluru,Karnataka,Software Engineer,598301,Retail,Verified,2014-12-23,BR1023
+CUST10372,Pranav,Kumar,M,1956-12-12,69,pranav.kumar97@email.com,9140519046,Thiruvananthapuram,Kerala,Retired,11077713,HNI,Verified,2013-02-07,BR1026
+CUST10373,Neha,Saxena,F,1977-06-01,48,neha.saxena752@email.com,9182894551,Ahmedabad,Gujarat,Lawyer,2096399,Premium,Verified,2013-11-17,BR1008
+CUST10374,Radha,Saxena,F,1963-07-22,62,radha.saxena357@email.com,9977399222,Visakhapatnam,Andhra Pradesh,Freelancer,700080,Retail,Verified,2012-09-14,BR1020
+CUST10375,Gaurav,Chawla,M,1956-01-10,69,gaurav.chawla327@email.com,9679745130,Nashik,Maharashtra,Pharmacist,1539178,Premium,Verified,2021-04-08,BR1024
+CUST10376,Arjun,Verma,M,1990-03-31,35,arjun.verma297@email.com,9944356532,Indore,Madhya Pradesh,Bank Employee,829247,Retail,Verified,2017-07-16,BR1024
+CUST10377,Nikhil,Malhotra,M,1959-06-04,66,nikhil.malhotra781@email.com,9244816382,Patna,Bihar,Student,717885,Retail,Verified,2020-12-10,BR1012
+CUST10378,Anjali,Malhotra,F,1972-08-04,53,anjali.malhotra273@email.com,9934052476,Patna,Bihar,Freelancer,3903973,Corporate,Verified,2022-12-02,BR1019
+CUST10379,Vihaan,Bhatt,M,1992-02-08,33,vihaan.bhatt174@email.com,9475505122,Nagpur,Maharashtra,Architect,636318,Retail,Verified,2019-12-02,BR1011
+CUST10380,Vikram,Verma,M,1975-12-12,50,vikram.verma972@email.com,9766796289,Kolkata,West Bengal,Chartered Accountant,389982,Retail,Verified,2016-06-14,BR1021
+CUST10381,Rahul,Shah,M,1964-12-25,61,rahul.shah209@email.com,9686718533,Lucknow,Uttar Pradesh,HR Manager,647997,Retail,Verified,2022-04-23,BR1014
+CUST10382,Swati,Desai,F,1967-09-06,58,swati.desai262@email.com,9282879331,Ludhiana,Punjab,Business Analyst,2122650,Premium,Verified,2025-08-15,BR1022
+CUST10383,Ananya,Das,F,1955-10-01,70,ananya.das889@email.com,9797299908,Delhi,Delhi,Bank Employee,1126265,Premium,Verified,2018-07-16,BR1012
+CUST10384,Aryan,Kumar,M,1998-06-25,27,aryan.kumar575@email.com,9865007974,Dehradun,Uttarakhand,Software Engineer,495472,Retail,Verified,2021-11-15,BR1019
+CUST10385,Priya,Menon,F,1990-04-17,35,priya.menon514@email.com,9396222040,Mysuru,Karnataka,Business Analyst,669007,Retail,Verified,2018-09-07,BR1005
+CUST10386,Manish,Patel,M,1975-03-28,50,manish.patel984@email.com,9827991473,Hyderabad,Telangana,Architect,8912372,HNI,Verified,2025-05-25,BR1010
+CUST10387,Amit,Mehta,M,1968-09-14,57,amit.mehta212@email.com,9800587168,Nagpur,Maharashtra,Chartered Accountant,11597173,HNI,Verified,2025-05-05,BR1009
+CUST10388,Pranav,Reddy,M,1982-09-21,43,pranav.reddy326@email.com,9172814771,Ludhiana,Punjab,Data Analyst,4935254,HNI,Verified,2012-08-27,BR1022
+CUST10389,Rahul,Pandey,M,1968-01-21,57,rahul.pandey764@email.com,9982292061,Mysuru,Karnataka,Marketing Executive,1762458,Premium,Verified,2014-03-20,BR1000
+CUST10390,Arjun,Rao,M,1957-05-08,68,arjun.rao237@email.com,9838066391,Thiruvananthapuram,Kerala,Software Engineer,2184217,Premium,Verified,2025-06-08,BR1019
+CUST10391,Myra,Pillai,F,1997-01-20,28,myra.pillai168@email.com,9307511166,Ludhiana,Punjab,Sales Manager,706281,Retail,Verified,2010-05-03,BR1020
+CUST10392,Sneha,Mehta,F,1973-03-13,52,sneha.mehta888@email.com,9591285126,Thiruvananthapuram,Kerala,Sales Manager,760623,Retail,Verified,2010-12-09,BR1006
+CUST10393,Sunita,Kumar,F,1990-05-12,35,sunita.kumar112@email.com,9584912105,Visakhapatnam,Andhra Pradesh,Retired,862203,Retail,Verified,2010-12-14,BR1023
+CUST10394,Siddharth,Joshi,M,1990-06-29,35,siddharth.joshi299@email.com,9571967377,Mysuru,Karnataka,Bank Employee,841198,Retail,Verified,2016-05-31,BR1001
+CUST10395,Aadhya,Chatterjee,F,1981-05-31,44,aadhya.chatterjee93@email.com,9875936087,Visakhapatnam,Andhra Pradesh,HR Manager,842081,Retail,Verified,2023-02-17,BR1029
+CUST10396,Sanjay,Chatterjee,M,1984-01-08,41,sanjay.chatterjee332@email.com,9842725930,Indore,Madhya Pradesh,Government Employee,511741,Retail,Verified,2012-10-09,BR1000
+CUST10397,Vihaan,Shah,M,1995-04-26,30,vihaan.shah388@email.com,9690929397,Nashik,Maharashtra,Bank Employee,702744,Retail,Verified,2013-10-31,BR1011
+CUST10398,Nisha,Mishra,F,1968-06-19,57,nisha.mishra748@email.com,9925310631,Pune,Maharashtra,Retired,353802,Retail,Verified,2014-01-20,BR1027
+CUST10399,Aryan,Reddy,M,1973-03-14,52,aryan.reddy557@email.com,9966997739,Bengaluru,Karnataka,Software Engineer,1861844,Premium,Verified,2021-01-25,BR1019
+CUST10400,Krishna,Malhotra,M,1997-09-05,28,krishna.malhotra635@email.com,9774992147,Indore,Madhya Pradesh,Data Analyst,306892,Retail,Verified,2014-08-28,BR1013
+CUST10401,Reyansh,Reddy,M,1959-12-10,66,reyansh.reddy943@email.com,9194170046,Nashik,Maharashtra,Business Analyst,334007,Retail,Verified,2013-12-31,BR1011
+CUST10402,Deepak,Singh,M,2005-06-08,20,deepak.singh331@email.com,9495748400,Pune,Maharashtra,Bank Employee,975163,Premium,Verified,2019-08-02,BR1014
+CUST10403,Kabir,Menon,M,1967-01-26,58,kabir.menon215@email.com,9847141233,Chennai,Tamil Nadu,Business Owner,9441706,HNI,Verified,2012-06-14,BR1022
+CUST10404,Nikhil,Desai,M,1980-10-06,45,nikhil.desai630@email.com,9704124018,Nagpur,Maharashtra,Student,2001826,Premium,Verified,2024-03-04,BR1019
+CUST10405,Meera,Naidu,F,1971-02-21,54,meera.naidu25@email.com,9599167150,Amritsar,Punjab,Doctor,604598,Retail,Verified,2014-08-26,BR1019
+CUST10406,Sneha,Verma,F,1984-12-11,41,sneha.verma261@email.com,9948465967,Kochi,Kerala,Teacher,923693,Premium,Verified,2021-05-13,BR1017
+CUST10407,Rekha,Sharma,F,1965-03-19,60,rekha.sharma199@email.com,9454887598,Vadodara,Gujarat,Lawyer,896557,Retail,Pending,2020-09-29,BR1010
+CUST10408,Lakshmi,Verma,F,1967-03-07,58,lakshmi.verma951@email.com,9897344195,Bhopal,Madhya Pradesh,Business Analyst,1602776,Premium,Verified,2016-09-18,BR1004
+CUST10409,Shreya,Joshi,F,1956-09-05,69,shreya.joshi861@email.com,9133471933,Kolkata,West Bengal,Lawyer,1038859,Premium,Rejected,2024-01-20,BR1018
+CUST10410,Anil,Kapoor,M,1989-12-13,36,anil.kapoor279@email.com,9544389067,Pune,Maharashtra,Teacher,623256,Retail,Verified,2015-05-01,BR1019
+CUST10411,Kavya,Pandey,F,1982-02-24,43,kavya.pandey936@email.com,9199432918,Kolkata,West Bengal,Retired,417683,Retail,Verified,2020-10-28,BR1016
+CUST10412,Krishna,Kumar,M,1998-05-17,27,krishna.kumar693@email.com,9242503964,Mysuru,Karnataka,Business Owner,643238,Retail,Verified,2020-04-21,BR1027
+CUST10413,Preeti,Mishra,F,2001-11-11,24,preeti.mishra479@email.com,9149542207,Chennai,Tamil Nadu,Doctor,346168,Retail,Verified,2024-10-12,BR1000
+CUST10414,Saanvi,Malhotra,F,1983-01-02,42,saanvi.malhotra546@email.com,9442684477,Nashik,Maharashtra,Retired,510297,Retail,Verified,2016-02-12,BR1028
+CUST10415,Reyansh,Patel,M,1965-04-08,60,reyansh.patel563@email.com,9441970569,Bengaluru,Karnataka,Marketing Executive,407348,Retail,Verified,2025-10-19,BR1019
+CUST10416,Nisha,Mehta,F,1970-05-14,55,nisha.mehta134@email.com,9131130659,Delhi,Delhi,Student,2033673,Premium,Pending,2011-02-18,BR1009
+CUST10417,Sanjay,Verma,M,1962-09-22,63,sanjay.verma341@email.com,9977721640,Nagpur,Maharashtra,Business Owner,767493,Retail,Verified,2025-01-17,BR1012
+CUST10418,Yash,Trivedi,M,1996-10-11,29,yash.trivedi701@email.com,9791939208,Guwahati,Assam,Retired,791022,Retail,Verified,2015-01-08,BR1004
+CUST10419,Pranav,Saxena,M,1978-02-24,47,pranav.saxena31@email.com,9170185347,Varanasi,Uttar Pradesh,Student,646373,Retail,Verified,2020-09-26,BR1011
+CUST10420,Sonal,Rao,F,1980-04-28,45,sonal.rao838@email.com,9866944883,Thiruvananthapuram,Kerala,Doctor,1965248,Premium,Verified,2024-07-26,BR1011
+CUST10421,Naveen,Singh,M,2002-10-18,23,naveen.singh163@email.com,9617945843,Indore,Madhya Pradesh,Bank Employee,550164,Retail,Verified,2014-09-02,BR1012
+CUST10422,Lakshmi,Chatterjee,F,2005-11-20,20,lakshmi.chatterjee118@email.com,9735830320,Ranchi,Jharkhand,Architect,547625,Retail,Verified,2022-06-14,BR1010
+CUST10423,Ajay,Das,M,1970-10-21,55,ajay.das507@email.com,9792551787,Lucknow,Uttar Pradesh,Business Analyst,414027,Retail,Verified,2013-02-12,BR1012
+CUST10424,Varun,Reddy,M,1968-05-21,57,varun.reddy307@email.com,9712329631,Indore,Madhya Pradesh,Civil Engineer,768881,Retail,Pending,2019-10-02,BR1017
+CUST10425,Diya,Malhotra,F,1955-09-24,70,diya.malhotra923@email.com,9689360922,Visakhapatnam,Andhra Pradesh,Business Analyst,433751,Retail,Verified,2022-07-24,BR1016
+CUST10426,Ira,Mishra,F,1980-04-26,45,ira.mishra416@email.com,9509702344,Dehradun,Uttarakhand,Freelancer,713420,Retail,Verified,2024-11-10,BR1000
+CUST10427,Nikhil,Reddy,M,1971-11-20,54,nikhil.reddy894@email.com,9819477978,Patna,Bihar,Chartered Accountant,1775007,Premium,Verified,2011-08-11,BR1012
+CUST10428,Arjun,Desai,M,1998-08-31,27,arjun.desai881@email.com,9589657032,Vadodara,Gujarat,Architect,15453793,Corporate,Pending,2023-12-24,BR1013
+CUST10429,Vikram,Pillai,M,1993-01-18,32,vikram.pillai620@email.com,9107977894,Patna,Bihar,Pharmacist,672566,Retail,Verified,2015-04-24,BR1026
+CUST10430,Sneha,Chauhan,F,2003-12-31,22,sneha.chauhan116@email.com,9723058861,Guwahati,Assam,Student,339704,Retail,Pending,2011-10-18,BR1011
+CUST10431,Gaurav,Desai,M,2002-03-24,23,gaurav.desai912@email.com,9755058332,Dehradun,Uttarakhand,Teacher,1984122,Premium,Verified,2024-02-23,BR1024
+CUST10432,Deepak,Chawla,M,2003-05-17,22,deepak.chawla481@email.com,9587516124,Ranchi,Jharkhand,HR Manager,355337,Retail,Pending,2022-11-15,BR1018
+CUST10433,Sneha,Agarwal,F,1981-06-07,44,sneha.agarwal63@email.com,9775705787,Lucknow,Uttar Pradesh,Student,618841,Retail,Verified,2022-11-06,BR1005
+CUST10434,Deepak,Singh,M,1957-06-13,68,deepak.singh136@email.com,9761207811,Lucknow,Uttar Pradesh,Marketing Executive,830155,Retail,Verified,2015-10-06,BR1015
+CUST10435,Gaurav,Nair,M,1970-08-31,55,gaurav.nair802@email.com,9852451295,Varanasi,Uttar Pradesh,Sales Manager,1675458,Premium,Verified,2021-10-30,BR1018
+CUST10436,Rahul,Iyer,M,1968-01-06,57,rahul.iyer244@email.com,9809386103,Visakhapatnam,Andhra Pradesh,Retired,2478655,Premium,Verified,2013-10-02,BR1029
+CUST10437,Anil,Desai,M,1985-12-16,40,anil.desai409@email.com,9611350152,Mumbai,Maharashtra,Civil Engineer,421628,Retail,Verified,2021-12-11,BR1020
+CUST10438,Sanjay,Bhatt,M,1989-12-29,36,sanjay.bhatt392@email.com,9828526750,Bhopal,Madhya Pradesh,Lawyer,755851,Retail,Pending,2025-04-26,BR1008
+CUST10439,Vihaan,Chauhan,M,2002-08-31,23,vihaan.chauhan277@email.com,9386783352,Nashik,Maharashtra,Doctor,12739641,Corporate,Verified,2023-02-07,BR1011
+CUST10440,Kavya,Trivedi,F,1976-09-10,49,kavya.trivedi321@email.com,9687994511,Mysuru,Karnataka,Software Engineer,504394,Retail,Verified,2011-07-11,BR1021
+CUST10441,Amit,Nair,M,2002-02-14,23,amit.nair198@email.com,9136552071,Chennai,Tamil Nadu,Software Engineer,530074,Retail,Verified,2011-04-11,BR1021
+CUST10442,Suresh,Chawla,M,1965-12-04,60,suresh.chawla918@email.com,9219019007,Ludhiana,Punjab,Government Employee,436217,Retail,Verified,2020-06-22,BR1003
+CUST10443,Rajesh,Das,M,1979-10-18,46,rajesh.das284@email.com,9934411164,Thiruvananthapuram,Kerala,Business Analyst,1439674,Premium,Verified,2017-06-18,BR1013
+CUST10444,Rohan,Pandey,M,1978-09-29,47,rohan.pandey661@email.com,9628342500,Pune,Maharashtra,Doctor,510416,Retail,Verified,2019-09-03,BR1014
+CUST10445,Suresh,Chawla,M,1964-07-13,61,suresh.chawla586@email.com,9881195659,Varanasi,Uttar Pradesh,Marketing Executive,973109,Premium,Verified,2010-06-03,BR1014
+CUST10446,Myra,Chawla,F,1955-01-29,70,myra.chawla589@email.com,9103976873,Varanasi,Uttar Pradesh,HR Manager,1217944,Premium,Verified,2021-01-02,BR1001
+CUST10447,Sneha,Bose,F,1961-04-16,64,sneha.bose342@email.com,9832115550,Patna,Bihar,Civil Engineer,805483,Retail,Verified,2024-03-07,BR1007
+CUST10448,Karan,Joshi,M,1985-07-05,40,karan.joshi568@email.com,9142231531,Delhi,Delhi,Bank Employee,604043,Retail,Verified,2016-09-14,BR1026
+CUST10449,Tanvi,Nair,F,1987-03-26,38,tanvi.nair37@email.com,9307331729,Bhopal,Madhya Pradesh,Software Engineer,5678687,HNI,Verified,2023-04-20,BR1002
+CUST10450,Nikhil,Bose,M,1960-08-26,65,nikhil.bose38@email.com,9464304610,Ranchi,Jharkhand,Business Analyst,2019754,Premium,Verified,2010-12-17,BR1017
+CUST10451,Ira,Gupta,F,2001-12-06,24,ira.gupta38@email.com,9889693867,Indore,Madhya Pradesh,Chartered Accountant,6408851,HNI,Verified,2010-06-06,BR1021
+CUST10452,Aditi,Chauhan,F,1959-02-09,66,aditi.chauhan841@email.com,9952225776,Ahmedabad,Gujarat,Doctor,1261233,Premium,Verified,2013-10-30,BR1022
+CUST10453,Ajay,Pandey,M,1964-07-16,61,ajay.pandey346@email.com,9971364069,Chennai,Tamil Nadu,Bank Employee,531287,Retail,Verified,2025-05-06,BR1015
+CUST10454,Rahul,Pandey,M,1974-02-17,51,rahul.pandey145@email.com,9913413214,Thiruvananthapuram,Kerala,Freelancer,651801,Retail,Verified,2018-04-19,BR1001
+CUST10455,Vikram,Mehta,M,1958-08-26,67,vikram.mehta83@email.com,9106817809,Hyderabad,Telangana,Software Engineer,1230834,Premium,Verified,2012-01-01,BR1003
+CUST10456,Sneha,Shah,F,1997-09-14,28,sneha.shah245@email.com,9287420491,Ludhiana,Punjab,Architect,584111,Retail,Verified,2023-05-17,BR1004
+CUST10457,Ashok,Menon,M,1962-11-24,63,ashok.menon197@email.com,9226173057,Nashik,Maharashtra,HR Manager,1778258,Premium,Rejected,2023-11-19,BR1026
+CUST10458,Sonal,Trivedi,F,2003-06-03,22,sonal.trivedi116@email.com,9955356664,Surat,Gujarat,Chartered Accountant,518217,Retail,Verified,2020-08-22,BR1007
+CUST10459,Aadhya,Rao,F,1958-11-13,67,aadhya.rao632@email.com,9964527175,Mumbai,Maharashtra,Retired,519770,Retail,Verified,2011-03-06,BR1020
+CUST10460,Reyansh,Naidu,M,1957-08-10,68,reyansh.naidu430@email.com,9313407685,Bhopal,Madhya Pradesh,Lawyer,546729,Retail,Verified,2012-06-21,BR1016
+CUST10461,Anika,Nair,F,1976-04-09,49,anika.nair600@email.com,9620128825,Mysuru,Karnataka,Business Analyst,3733624,HNI,Verified,2013-04-02,BR1013
+CUST10462,Yash,Kapoor,M,1995-10-27,30,yash.kapoor999@email.com,9389582299,Pune,Maharashtra,Business Owner,779975,Retail,Verified,2010-09-20,BR1012
+CUST10463,Rohan,Reddy,M,1964-12-19,61,rohan.reddy908@email.com,9416927261,Dehradun,Uttarakhand,Architect,479517,Retail,Verified,2024-04-23,BR1014
+CUST10464,Anil,Joshi,M,1975-08-10,50,anil.joshi286@email.com,9115573397,Delhi,Delhi,Freelancer,10443828,HNI,Verified,2015-07-14,BR1013
+CUST10465,Rahul,Chatterjee,M,1974-12-14,51,rahul.chatterjee46@email.com,9143012678,Amritsar,Punjab,Student,456206,Retail,Verified,2021-04-23,BR1029
+CUST10466,Amit,Pillai,M,1990-05-18,35,amit.pillai86@email.com,9699670808,Bhopal,Madhya Pradesh,Software Engineer,1848839,Premium,Verified,2019-02-14,BR1025
+CUST10467,Arjun,Agarwal,M,1981-07-15,44,arjun.agarwal721@email.com,9593151190,Ahmedabad,Gujarat,Pharmacist,6929202,Corporate,Verified,2010-07-19,BR1020
+CUST10468,Kavya,Trivedi,F,1967-06-09,58,kavya.trivedi882@email.com,9773563645,Dehradun,Uttarakhand,Teacher,688414,Retail,Verified,2025-06-29,BR1022
+CUST10469,Divya,Verma,F,1981-08-10,44,divya.verma636@email.com,9460449408,Nagpur,Maharashtra,Business Analyst,868784,Retail,Verified,2025-02-17,BR1024
+CUST10470,Tanvi,Verma,F,1964-12-15,61,tanvi.verma664@email.com,9699996680,Coimbatore,Tamil Nadu,Teacher,342859,Retail,Verified,2014-08-05,BR1011
+CUST10471,Rahul,Mehta,M,2003-05-31,22,rahul.mehta362@email.com,9387073305,Chennai,Tamil Nadu,HR Manager,519984,Retail,Verified,2016-03-20,BR1020
+CUST10472,Aditya,Agarwal,M,1985-12-21,40,aditya.agarwal922@email.com,9413816461,Indore,Madhya Pradesh,Retired,428670,Retail,Verified,2025-02-06,BR1015
+CUST10473,Krishna,Saxena,M,1996-01-29,29,krishna.saxena169@email.com,9396291256,Delhi,Delhi,Doctor,487497,Retail,Verified,2021-02-17,BR1002
+CUST10474,Pranav,Gupta,M,2001-09-17,24,pranav.gupta431@email.com,9576591102,Nashik,Maharashtra,Software Engineer,867735,Retail,Verified,2011-05-31,BR1000
+CUST10475,Pranav,Naidu,M,1975-11-04,50,pranav.naidu498@email.com,9737112501,Raipur,Chhattisgarh,HR Manager,2113632,Premium,Verified,2019-12-27,BR1016
+CUST10476,Isha,Malhotra,F,1966-11-02,59,isha.malhotra995@email.com,9409394722,Amritsar,Punjab,Business Analyst,572637,Retail,Verified,2016-05-18,BR1025
+CUST10477,Aadhya,Kapoor,F,1969-06-04,56,aadhya.kapoor244@email.com,9225539035,Ludhiana,Punjab,Business Analyst,483877,Retail,Rejected,2022-11-20,BR1017
+CUST10478,Vikram,Patel,M,1988-03-01,37,vikram.patel152@email.com,9500414366,Pune,Maharashtra,Retired,336374,Retail,Verified,2013-08-24,BR1006
+CUST10479,Ira,Chauhan,F,1957-03-27,68,ira.chauhan5@email.com,9892952947,Coimbatore,Tamil Nadu,Data Analyst,452446,Retail,Rejected,2017-06-06,BR1029
+CUST10480,Meera,Saxena,F,1981-01-01,44,meera.saxena706@email.com,9220597977,Thiruvananthapuram,Kerala,Student,2427868,Premium,Pending,2013-02-16,BR1018
+CUST10481,Kabir,Sharma,M,1991-01-12,34,kabir.sharma623@email.com,9788604221,Visakhapatnam,Andhra Pradesh,Business Owner,674754,Retail,Verified,2014-12-25,BR1026
+CUST10482,Kiara,Sharma,F,1962-07-02,63,kiara.sharma503@email.com,9441189853,Patna,Bihar,Architect,391621,Retail,Verified,2011-04-05,BR1027
+CUST10483,Pooja,Reddy,F,1993-05-13,32,pooja.reddy457@email.com,9702404613,Kochi,Kerala,Teacher,598477,Retail,Verified,2019-12-19,BR1012
+CUST10484,Lakshmi,Das,F,1980-11-22,45,lakshmi.das856@email.com,9730479792,Pune,Maharashtra,Architect,2427997,Premium,Verified,2014-08-30,BR1025
+CUST10485,Meera,Mishra,F,2002-02-16,23,meera.mishra655@email.com,9393484627,Chandigarh,Punjab,Freelancer,2611047,HNI,Verified,2020-05-13,BR1002
+CUST10486,Krishna,Rao,M,1989-04-01,36,krishna.rao573@email.com,9894414358,Lucknow,Uttar Pradesh,Retired,616662,Retail,Verified,2010-01-21,BR1017
+CUST10487,Rohan,Singh,M,1997-05-24,28,rohan.singh929@email.com,9838565998,Chennai,Tamil Nadu,Sales Manager,1774842,Premium,Verified,2016-03-20,BR1020
+CUST10488,Diya,Kapoor,F,1987-06-16,38,diya.kapoor383@email.com,9650320457,Guwahati,Assam,Pharmacist,570439,Retail,Verified,2015-10-28,BR1015
+CUST10489,Anil,Verma,M,1968-02-10,57,anil.verma280@email.com,9487796299,Chandigarh,Punjab,Freelancer,5239868,HNI,Verified,2017-12-26,BR1014
+CUST10490,Kabir,Singh,M,2002-07-07,23,kabir.singh614@email.com,9908128706,Nashik,Maharashtra,Government Employee,503229,Retail,Verified,2017-02-03,BR1029
+CUST10491,Riya,Bhatt,F,1987-07-11,38,riya.bhatt289@email.com,9500520940,Chennai,Tamil Nadu,Student,450698,Retail,Verified,2013-08-28,BR1017
+CUST10492,Krishna,Reddy,M,2000-02-28,25,krishna.reddy730@email.com,9691752891,Ahmedabad,Gujarat,Doctor,885792,Retail,Verified,2011-09-18,BR1026
+CUST10493,Ajay,Reddy,M,1956-07-23,69,ajay.reddy782@email.com,9467268165,Bhopal,Madhya Pradesh,Government Employee,680180,Retail,Verified,2010-08-24,BR1011
+CUST10494,Ishaan,Reddy,M,1967-10-09,58,ishaan.reddy708@email.com,9919290447,Ludhiana,Punjab,Doctor,520034,Retail,Verified,2020-11-11,BR1007
+CUST10495,Ananya,Gupta,F,1964-09-02,61,ananya.gupta45@email.com,9171132564,Mumbai,Maharashtra,Civil Engineer,1883737,Premium,Verified,2012-03-01,BR1025
+CUST10496,Yash,Kapoor,M,1973-06-05,52,yash.kapoor867@email.com,9901224008,Guwahati,Assam,Marketing Executive,668609,Retail,Pending,2017-10-20,BR1028
+CUST10497,Aadhya,Mishra,F,1999-11-30,26,aadhya.mishra840@email.com,9720766308,Thiruvananthapuram,Kerala,Software Engineer,2095871,Premium,Verified,2014-04-19,BR1023
+CUST10498,Aadhya,Saxena,F,2003-03-10,22,aadhya.saxena715@email.com,9732842568,Bengaluru,Karnataka,Government Employee,524411,Retail,Verified,2012-05-29,BR1023
+CUST10499,Ajay,Agarwal,M,1989-01-21,36,ajay.agarwal478@email.com,9218451078,Nagpur,Maharashtra,HR Manager,727376,Retail,Verified,2018-02-07,BR1006
+CUST10500,Shreya,Desai,F,1958-08-23,67,shreya.desai704@email.com,9576693984,Delhi,Delhi,Sales Manager,703472,Retail,Verified,2016-07-08,BR1010
+CUST10501,Kiara,Mishra,F,1961-03-30,64,kiara.mishra689@email.com,9212927452,Amritsar,Punjab,Bank Employee,1276014,Premium,Verified,2024-10-08,BR1026
+CUST10502,Vihaan,Reddy,M,1990-06-03,35,vihaan.reddy373@email.com,9313767380,Coimbatore,Tamil Nadu,Lawyer,406663,Retail,Verified,2019-01-25,BR1022
+CUST10503,Ishaan,Pandey,M,1993-02-06,32,ishaan.pandey488@email.com,9815838988,Mysuru,Karnataka,Architect,586232,Retail,Pending,2020-11-13,BR1015
+CUST10504,Myra,Trivedi,F,1995-10-15,30,myra.trivedi102@email.com,9892204952,Chennai,Tamil Nadu,Business Analyst,821429,Retail,Verified,2021-03-04,BR1003
+CUST10505,Reyansh,Bose,M,1984-05-01,41,reyansh.bose786@email.com,9628482314,Hyderabad,Telangana,Retired,2494196,Premium,Verified,2024-11-06,BR1009
+CUST10506,Meera,Pillai,F,1978-06-23,47,meera.pillai441@email.com,9227919275,Patna,Bihar,Bank Employee,2046346,Premium,Verified,2018-06-10,BR1010
+CUST10507,Kavya,Verma,F,1957-12-12,68,kavya.verma442@email.com,9244405651,Pune,Maharashtra,Civil Engineer,2380714,Premium,Verified,2020-12-07,BR1017
+CUST10508,Anil,Bhatt,M,1999-01-04,26,anil.bhatt519@email.com,9159847287,Vadodara,Gujarat,Bank Employee,1898058,Premium,Verified,2023-04-04,BR1017
+CUST10509,Swati,Bhatt,F,1986-08-25,39,swati.bhatt858@email.com,9493429840,Thiruvananthapuram,Kerala,Consultant,329514,Retail,Verified,2023-02-05,BR1009
+CUST10510,Varun,Saxena,M,1985-08-13,40,varun.saxena678@email.com,9362238769,Coimbatore,Tamil Nadu,Sales Manager,674725,Retail,Verified,2016-12-31,BR1003
+CUST10511,Yash,Shah,M,1960-11-16,65,yash.shah39@email.com,9594897685,Dehradun,Uttarakhand,Freelancer,478026,Retail,Verified,2019-06-13,BR1009
+CUST10512,Saanvi,Shah,F,1997-02-20,28,saanvi.shah587@email.com,9204932137,Guwahati,Assam,Student,12318665,Corporate,Verified,2025-02-21,BR1000
+CUST10513,Rahul,Menon,M,2000-02-08,25,rahul.menon993@email.com,9568141917,Ranchi,Jharkhand,Business Owner,2189388,Premium,Verified,2011-09-10,BR1024
+CUST10514,Kabir,Patel,M,1959-04-07,66,kabir.patel607@email.com,9461677118,Lucknow,Uttar Pradesh,Marketing Executive,536858,Retail,Verified,2021-11-29,BR1018
+CUST10515,Sneha,Gupta,F,1986-02-27,39,sneha.gupta680@email.com,9679764298,Ranchi,Jharkhand,Lawyer,1958306,Premium,Verified,2019-01-09,BR1002
+CUST10516,Swati,Pillai,F,1995-08-30,30,swati.pillai591@email.com,9636015820,Vadodara,Gujarat,Business Owner,319506,Retail,Verified,2020-06-25,BR1024
+CUST10517,Aditi,Chawla,F,2002-10-17,23,aditi.chawla206@email.com,9491136945,Ranchi,Jharkhand,Retired,3504648,HNI,Verified,2013-05-17,BR1019
+CUST10518,Sonal,Chatterjee,F,1991-10-22,34,sonal.chatterjee274@email.com,9984452639,Chandigarh,Punjab,Civil Engineer,2229443,Premium,Verified,2015-10-02,BR1027
+CUST10519,Sanjay,Mehta,M,1965-03-10,60,sanjay.mehta433@email.com,9794627259,Hyderabad,Telangana,Business Analyst,625625,Retail,Verified,2016-02-13,BR1006
+CUST10520,Aarav,Patel,M,1979-12-03,46,aarav.patel57@email.com,9190118660,Vadodara,Gujarat,Lawyer,344283,Retail,Verified,2011-06-05,BR1017
+CUST10521,Tanvi,Agarwal,F,1963-02-07,62,tanvi.agarwal956@email.com,9229539022,Coimbatore,Tamil Nadu,HR Manager,1395015,Premium,Verified,2023-01-07,BR1026
+CUST10522,Meera,Saxena,F,1963-02-05,62,meera.saxena958@email.com,9554052132,Ahmedabad,Gujarat,Business Owner,628634,Retail,Verified,2013-12-05,BR1019
+CUST10523,Rohan,Das,M,1991-08-21,34,rohan.das325@email.com,9685989264,Jaipur,Rajasthan,Freelancer,814178,Retail,Verified,2015-07-12,BR1027
+CUST10524,Tanvi,Naidu,F,1968-01-01,57,tanvi.naidu708@email.com,9946970463,Kochi,Kerala,Sales Manager,944196,Premium,Verified,2018-08-18,BR1015
+CUST10525,Anjali,Shah,F,1987-07-22,38,anjali.shah9@email.com,9521954302,Amritsar,Punjab,Marketing Executive,1395729,Premium,Verified,2015-04-13,BR1025
+CUST10526,Kiara,Mishra,F,1969-05-17,56,kiara.mishra843@email.com,9936935232,Varanasi,Uttar Pradesh,Student,971056,Premium,Verified,2019-04-06,BR1014
+CUST10527,Preeti,Chatterjee,F,1964-01-03,61,preeti.chatterjee617@email.com,9883006462,Raipur,Chhattisgarh,Data Analyst,1039183,Premium,Verified,2020-03-02,BR1005
+CUST10528,Varun,Verma,M,1971-06-26,54,varun.verma644@email.com,9428079168,Nashik,Maharashtra,Lawyer,906451,Premium,Verified,2012-06-26,BR1014
+CUST10529,Ishaan,Pillai,M,1966-09-02,59,ishaan.pillai267@email.com,9286271681,Dehradun,Uttarakhand,Pharmacist,1846843,Premium,Verified,2016-04-27,BR1019
+CUST10530,Aditya,Chatterjee,M,1987-12-24,38,aditya.chatterjee946@email.com,9699717002,Pune,Maharashtra,Architect,2847870,HNI,Verified,2011-12-30,BR1012
+CUST10531,Kiara,Patel,F,1970-02-20,55,kiara.patel175@email.com,9709072427,Mumbai,Maharashtra,Doctor,1213003,Premium,Verified,2021-10-17,BR1012
+CUST10532,Rekha,Chauhan,F,1995-09-15,30,rekha.chauhan969@email.com,9973394943,Raipur,Chhattisgarh,Marketing Executive,535388,Retail,Verified,2021-01-31,BR1021
+CUST10533,Myra,Chatterjee,F,1973-07-15,52,myra.chatterjee185@email.com,9538649410,Visakhapatnam,Andhra Pradesh,Chartered Accountant,15536858,Corporate,Verified,2015-11-15,BR1006
+CUST10534,Suresh,Das,M,1977-04-11,48,suresh.das137@email.com,9447082726,Kochi,Kerala,Bank Employee,1079808,Premium,Verified,2025-12-31,BR1018
+CUST10535,Preeti,Chatterjee,F,1977-12-27,48,preeti.chatterjee931@email.com,9480428530,Delhi,Delhi,Architect,354644,Retail,Pending,2023-06-02,BR1003
+CUST10536,Aarav,Patel,M,2000-04-06,25,aarav.patel992@email.com,9700823397,Visakhapatnam,Andhra Pradesh,Business Analyst,713869,Retail,Verified,2015-11-03,BR1012
+CUST10537,Siddharth,Menon,M,1985-06-06,40,siddharth.menon146@email.com,9379608825,Amritsar,Punjab,Doctor,632731,Retail,Verified,2012-11-13,BR1014
+CUST10538,Sonal,Pandey,F,1980-03-17,45,sonal.pandey321@email.com,9567910238,Mysuru,Karnataka,Government Employee,6925124,HNI,Verified,2021-01-07,BR1011
+CUST10539,Manish,Mishra,M,1994-06-22,31,manish.mishra267@email.com,9275615795,Mumbai,Maharashtra,Retired,541026,Retail,Verified,2021-02-06,BR1006
+CUST10540,Vikram,Agarwal,M,2005-04-26,20,vikram.agarwal209@email.com,9405067716,Bhopal,Madhya Pradesh,Government Employee,455245,Retail,Verified,2021-05-30,BR1014
+CUST10541,Nisha,Saxena,F,1974-01-20,51,nisha.saxena253@email.com,9924905837,Guwahati,Assam,Student,898514,Retail,Verified,2017-05-16,BR1000
+CUST10542,Kabir,Bhatt,M,1965-12-11,60,kabir.bhatt84@email.com,9594171613,Coimbatore,Tamil Nadu,Student,411222,Retail,Verified,2016-01-16,BR1011
+CUST10543,Rahul,Verma,M,1995-08-26,30,rahul.verma821@email.com,9791107513,Chandigarh,Punjab,Civil Engineer,3133505,Corporate,Verified,2011-03-31,BR1023
+CUST10544,Manish,Kapoor,M,1989-03-20,36,manish.kapoor873@email.com,9323577467,Delhi,Delhi,Government Employee,551742,Retail,Verified,2019-01-10,BR1012
+CUST10545,Anjali,Trivedi,F,1968-10-29,57,anjali.trivedi368@email.com,9814596978,Chennai,Tamil Nadu,Doctor,753360,Retail,Verified,2021-07-01,BR1009
+CUST10546,Nikhil,Das,M,1989-10-25,36,nikhil.das629@email.com,9300098048,Bhopal,Madhya Pradesh,Freelancer,743621,Retail,Verified,2012-02-01,BR1008
+CUST10547,Siddharth,Kumar,M,1996-08-01,29,siddharth.kumar86@email.com,9412139994,Vadodara,Gujarat,Retired,1938767,Premium,Verified,2020-09-17,BR1007
+CUST10548,Myra,Reddy,F,1981-12-13,44,myra.reddy79@email.com,9148420285,Raipur,Chhattisgarh,HR Manager,609834,Retail,Verified,2019-07-13,BR1007
+CUST10549,Ira,Das,F,2005-12-31,20,ira.das759@email.com,9810364316,Raipur,Chhattisgarh,Retired,385741,Retail,Verified,2014-02-01,BR1008
+CUST10550,Ananya,Iyer,F,1992-05-05,33,ananya.iyer350@email.com,9969737332,Amritsar,Punjab,Government Employee,777100,Retail,Verified,2011-10-03,BR1022
+CUST10551,Sonal,Bhatt,F,1964-07-16,61,sonal.bhatt672@email.com,9612303560,Nagpur,Maharashtra,Retired,714118,Retail,Verified,2024-10-02,BR1017
+CUST10552,Isha,Kapoor,F,1987-05-13,38,isha.kapoor139@email.com,9114899158,Ludhiana,Punjab,Business Owner,5697306,Corporate,Verified,2010-05-11,BR1021
+CUST10553,Pranav,Sharma,M,1973-10-09,52,pranav.sharma89@email.com,9423108101,Bhopal,Madhya Pradesh,Retired,553524,Retail,Verified,2019-06-19,BR1020
+CUST10554,Vihaan,Rao,M,1968-09-03,57,vihaan.rao600@email.com,9360521605,Mysuru,Karnataka,Business Owner,808608,Retail,Verified,2018-10-15,BR1022
+CUST10555,Rahul,Sharma,M,1964-03-18,61,rahul.sharma38@email.com,9623445398,Nashik,Maharashtra,Bank Employee,1939565,Premium,Verified,2023-04-04,BR1027
+CUST10556,Anika,Shah,F,1960-06-12,65,anika.shah915@email.com,9796107135,Surat,Gujarat,Freelancer,631192,Retail,Verified,2012-08-15,BR1000
+CUST10557,Swati,Chawla,F,1986-02-09,39,swati.chawla353@email.com,9570417771,Indore,Madhya Pradesh,Sales Manager,469170,Retail,Verified,2023-03-08,BR1022
+CUST10558,Aditi,Kapoor,F,1997-01-10,28,aditi.kapoor819@email.com,9273973824,Hyderabad,Telangana,Architect,709333,Retail,Verified,2025-06-29,BR1028
+CUST10559,Deepak,Menon,M,1966-08-01,59,deepak.menon311@email.com,9352027504,Pune,Maharashtra,Business Owner,816094,Retail,Verified,2010-05-29,BR1006
+CUST10560,Tanvi,Patel,F,1987-01-12,38,tanvi.patel441@email.com,9222373596,Vadodara,Gujarat,Architect,827935,Retail,Verified,2022-08-09,BR1005
+CUST10561,Nikhil,Patel,M,1985-07-13,40,nikhil.patel619@email.com,9818855001,Ranchi,Jharkhand,Doctor,1460970,Premium,Verified,2019-10-27,BR1011
+CUST10562,Radha,Trivedi,F,1964-12-13,61,radha.trivedi108@email.com,9279364596,Chennai,Tamil Nadu,Doctor,2079592,Premium,Verified,2018-02-10,BR1025
+CUST10563,Gaurav,Singh,M,1994-08-11,31,gaurav.singh839@email.com,9247932060,Thiruvananthapuram,Kerala,Doctor,404117,Retail,Verified,2019-11-07,BR1016
+CUST10564,Rekha,Trivedi,F,1955-08-04,70,rekha.trivedi88@email.com,9385632109,Ahmedabad,Gujarat,Consultant,1501376,Premium,Verified,2019-04-23,BR1026
+CUST10565,Anjali,Bhatt,F,1977-01-07,48,anjali.bhatt424@email.com,9539492534,Hyderabad,Telangana,Retired,1378533,Premium,Pending,2021-07-30,BR1024
+CUST10566,Saanvi,Das,F,1968-01-23,57,saanvi.das323@email.com,9531269332,Thiruvananthapuram,Kerala,Government Employee,1045923,Premium,Verified,2018-10-27,BR1000
+CUST10567,Deepak,Chauhan,M,1968-07-17,57,deepak.chauhan908@email.com,9831079302,Amritsar,Punjab,Data Analyst,845027,Retail,Verified,2017-01-13,BR1018
+CUST10568,Saanvi,Pandey,F,1980-02-06,45,saanvi.pandey660@email.com,9320260494,Amritsar,Punjab,Data Analyst,2368626,Premium,Verified,2023-11-13,BR1016
+CUST10569,Preeti,Agarwal,F,1991-04-16,34,preeti.agarwal400@email.com,9878568781,Thiruvananthapuram,Kerala,Chartered Accountant,11516638,HNI,Verified,2022-02-17,BR1006
+CUST10570,Kiara,Iyer,F,2000-11-26,25,kiara.iyer607@email.com,9377766466,Patna,Bihar,Sales Manager,467800,Retail,Verified,2016-10-25,BR1009
+CUST10571,Divya,Nair,F,1960-05-18,65,divya.nair775@email.com,9798965570,Raipur,Chhattisgarh,Doctor,832151,Retail,Verified,2022-11-03,BR1011
+CUST10572,Vikram,Kumar,M,1976-03-07,49,vikram.kumar359@email.com,9421265286,Ranchi,Jharkhand,Civil Engineer,9346297,Corporate,Verified,2022-11-06,BR1023
+CUST10573,Ashok,Bose,M,2001-08-15,24,ashok.bose466@email.com,9205213639,Mysuru,Karnataka,Chartered Accountant,841538,Retail,Verified,2019-03-30,BR1007
+CUST10574,Aditya,Verma,M,1993-02-12,32,aditya.verma413@email.com,9731617307,Amritsar,Punjab,Data Analyst,767836,Retail,Verified,2018-11-09,BR1004
+CUST10575,Nisha,Menon,F,1992-12-26,33,nisha.menon148@email.com,9643083464,Indore,Madhya Pradesh,Chartered Accountant,9494797,HNI,Verified,2020-04-07,BR1022
+CUST10576,Ashok,Pillai,M,2002-06-21,23,ashok.pillai944@email.com,9227524085,Chennai,Tamil Nadu,Architect,796349,Retail,Verified,2012-06-22,BR1022
+CUST10577,Karan,Malhotra,M,1980-12-24,45,karan.malhotra302@email.com,9621758578,Mumbai,Maharashtra,Software Engineer,689511,Retail,Verified,2013-03-10,BR1016
+CUST10578,Ananya,Chauhan,F,1982-05-18,43,ananya.chauhan358@email.com,9172546866,Amritsar,Punjab,Business Analyst,812537,Retail,Verified,2022-11-08,BR1009
+CUST10579,Nisha,Das,F,1985-04-22,40,nisha.das652@email.com,9594926438,Ranchi,Jharkhand,Retired,439260,Retail,Verified,2013-05-05,BR1012
+CUST10580,Diya,Naidu,F,1991-10-01,34,diya.naidu754@email.com,9397829240,Coimbatore,Tamil Nadu,Teacher,3268728,HNI,Verified,2025-11-11,BR1007
+CUST10581,Anil,Chawla,M,1982-09-16,43,anil.chawla591@email.com,9913483088,Patna,Bihar,Business Analyst,886523,Retail,Pending,2021-09-14,BR1020
+CUST10582,Varun,Menon,M,2000-02-04,25,varun.menon806@email.com,9320981432,Amritsar,Punjab,Sales Manager,857695,Retail,Verified,2022-12-31,BR1000
+CUST10583,Diya,Naidu,F,2002-11-13,23,diya.naidu448@email.com,9293818994,Visakhapatnam,Andhra Pradesh,Freelancer,347168,Retail,Verified,2021-11-03,BR1010
+CUST10584,Pooja,Patel,F,1963-03-02,62,pooja.patel787@email.com,9196237938,Chennai,Tamil Nadu,Chartered Accountant,599212,Retail,Verified,2019-02-19,BR1003
+CUST10585,Vivaan,Kapoor,M,1984-03-08,41,vivaan.kapoor146@email.com,9543265118,Pune,Maharashtra,Lawyer,1717763,Premium,Verified,2012-09-17,BR1000
+CUST10586,Krishna,Mehta,M,1976-03-20,49,krishna.mehta326@email.com,9599100469,Bhopal,Madhya Pradesh,Data Analyst,1141344,Premium,Verified,2020-11-10,BR1016
+CUST10587,Amit,Chawla,M,1975-12-21,50,amit.chawla782@email.com,9695612588,Varanasi,Uttar Pradesh,Chartered Accountant,880990,Retail,Verified,2019-02-15,BR1028
+CUST10588,Diya,Mishra,F,1999-11-24,26,diya.mishra551@email.com,9555000733,Kolkata,West Bengal,Data Analyst,9726254,Corporate,Verified,2010-01-09,BR1025
+CUST10589,Radha,Kapoor,F,1980-12-13,45,radha.kapoor360@email.com,9778827038,Nashik,Maharashtra,Business Owner,805608,Retail,Verified,2021-06-12,BR1005
+CUST10590,Ananya,Rao,F,2002-12-01,23,ananya.rao743@email.com,9697514863,Guwahati,Assam,Marketing Executive,714507,Retail,Verified,2014-09-24,BR1002
+CUST10591,Tanvi,Bhatt,F,1985-09-27,40,tanvi.bhatt350@email.com,9326155683,Nashik,Maharashtra,Retired,12292388,Corporate,Pending,2017-05-14,BR1008
+CUST10592,Yash,Shah,M,1966-12-30,59,yash.shah424@email.com,9696775664,Nashik,Maharashtra,Student,799676,Retail,Verified,2022-01-26,BR1029
+CUST10593,Naveen,Saxena,M,1961-12-15,64,naveen.saxena996@email.com,9972717220,Patna,Bihar,Bank Employee,4570571,HNI,Verified,2018-01-11,BR1000
+CUST10594,Aadhya,Pandey,F,1955-10-04,70,aadhya.pandey761@email.com,9121240400,Chennai,Tamil Nadu,Marketing Executive,502365,Retail,Verified,2025-11-27,BR1014
+CUST10595,Kiara,Iyer,F,1982-03-14,43,kiara.iyer505@email.com,9855965460,Ranchi,Jharkhand,Architect,817795,Retail,Verified,2014-05-26,BR1022
+CUST10596,Ira,Mishra,F,1979-11-19,46,ira.mishra67@email.com,9731536919,Guwahati,Assam,Chartered Accountant,878588,Retail,Verified,2012-11-09,BR1016
+CUST10597,Aditi,Malhotra,F,1975-06-14,50,aditi.malhotra630@email.com,9371571930,Amritsar,Punjab,Data Analyst,1302342,Premium,Verified,2010-01-17,BR1016
+CUST10598,Anjali,Bhatt,F,1959-08-27,66,anjali.bhatt478@email.com,9632119301,Dehradun,Uttarakhand,Consultant,726640,Retail,Verified,2010-12-23,BR1010
+CUST10599,Vivaan,Patel,M,1992-09-07,33,vivaan.patel902@email.com,9713986637,Patna,Bihar,Software Engineer,710893,Retail,Rejected,2015-01-23,BR1014
+CUST10600,Diya,Chauhan,F,1977-06-05,48,diya.chauhan492@email.com,9563801642,Kolkata,West Bengal,Software Engineer,365896,Retail,Verified,2024-01-18,BR1005
+CUST10601,Radha,Patel,F,1977-03-04,48,radha.patel814@email.com,9354201569,Chennai,Tamil Nadu,Teacher,657356,Retail,Verified,2023-11-24,BR1015
+CUST10602,Rekha,Nair,F,1995-01-20,30,rekha.nair912@email.com,9844493568,Guwahati,Assam,Teacher,363634,Retail,Verified,2011-05-23,BR1003
+CUST10603,Ananya,Singh,F,1993-09-28,32,ananya.singh412@email.com,9202896950,Delhi,Delhi,Architect,1009478,Premium,Verified,2015-03-25,BR1003
+CUST10604,Vikram,Bose,M,1996-08-24,29,vikram.bose530@email.com,9452395271,Ranchi,Jharkhand,Pharmacist,2935740,HNI,Verified,2012-04-21,BR1013
+CUST10605,Suresh,Shah,M,1961-01-22,64,suresh.shah364@email.com,9552052831,Guwahati,Assam,Student,2236649,Premium,Verified,2019-12-22,BR1025
+CUST10606,Ishaan,Reddy,M,1958-12-15,67,ishaan.reddy598@email.com,9681048625,Mumbai,Maharashtra,Chartered Accountant,757019,Retail,Verified,2016-12-03,BR1004
+CUST10607,Isha,Agarwal,F,1955-09-22,70,isha.agarwal839@email.com,9996762249,Surat,Gujarat,Data Analyst,1020204,Premium,Verified,2019-06-20,BR1018
+CUST10608,Kiara,Gupta,F,1973-01-20,52,kiara.gupta873@email.com,9721063811,Ranchi,Jharkhand,Pharmacist,798833,Retail,Pending,2023-10-27,BR1002
+CUST10609,Sneha,Kumar,F,1969-07-23,56,sneha.kumar655@email.com,9339471365,Chennai,Tamil Nadu,Sales Manager,6181020,HNI,Verified,2014-10-13,BR1014
+CUST10610,Nikhil,Desai,M,1984-09-28,41,nikhil.desai11@email.com,9179168231,Ranchi,Jharkhand,Consultant,719758,Retail,Verified,2012-08-01,BR1023
+CUST10611,Kabir,Das,M,1972-06-10,53,kabir.das203@email.com,9405051006,Nashik,Maharashtra,Government Employee,2998042,HNI,Verified,2015-11-17,BR1018
+CUST10612,Rahul,Mishra,M,2004-09-30,21,rahul.mishra852@email.com,9827408955,Ahmedabad,Gujarat,Chartered Accountant,484630,Retail,Verified,2012-06-28,BR1005
+CUST10613,Aditi,Gupta,F,1982-05-15,43,aditi.gupta819@email.com,9769159960,Indore,Madhya Pradesh,Freelancer,690437,Retail,Verified,2011-06-20,BR1007
+CUST10614,Arjun,Saxena,M,1966-09-25,59,arjun.saxena614@email.com,9561215232,Ranchi,Jharkhand,Sales Manager,696566,Retail,Pending,2023-10-26,BR1006
+CUST10615,Pranav,Joshi,M,1981-05-23,44,pranav.joshi872@email.com,9645750195,Ranchi,Jharkhand,Pharmacist,355846,Retail,Verified,2014-09-11,BR1004
+CUST10616,Naveen,Menon,M,1960-10-26,65,naveen.menon476@email.com,9292198192,Pune,Maharashtra,Lawyer,833891,Retail,Verified,2021-10-14,BR1016
+CUST10617,Preeti,Menon,F,1997-07-03,28,preeti.menon463@email.com,9351668540,Jaipur,Rajasthan,Bank Employee,338382,Retail,Verified,2019-07-14,BR1018
+CUST10618,Nisha,Rao,F,1988-07-24,37,nisha.rao361@email.com,9347151294,Jaipur,Rajasthan,Pharmacist,388109,Retail,Verified,2021-06-28,BR1017
+CUST10619,Sneha,Das,F,1996-12-11,29,sneha.das26@email.com,9292807232,Nagpur,Maharashtra,Retired,821711,Retail,Verified,2024-06-22,BR1013
+CUST10620,Karan,Saxena,M,1962-05-24,63,karan.saxena949@email.com,9344535679,Lucknow,Uttar Pradesh,Doctor,873206,Retail,Verified,2018-01-30,BR1026
+CUST10621,Manish,Gupta,M,1984-12-10,41,manish.gupta723@email.com,9748576610,Kolkata,West Bengal,Chartered Accountant,617420,Retail,Rejected,2022-03-08,BR1021
+CUST10622,Saanvi,Trivedi,F,1981-11-13,44,saanvi.trivedi670@email.com,9650450492,Lucknow,Uttar Pradesh,Chartered Accountant,723426,Retail,Verified,2015-02-08,BR1026
+CUST10623,Gaurav,Desai,M,1973-10-30,52,gaurav.desai349@email.com,9950312143,Bhopal,Madhya Pradesh,Teacher,879459,Retail,Verified,2014-03-19,BR1007
+CUST10624,Rekha,Shah,F,1992-06-21,33,rekha.shah592@email.com,9237810085,Kolkata,West Bengal,Civil Engineer,885573,Retail,Pending,2010-03-21,BR1014
+CUST10625,Lakshmi,Bhatt,F,1986-10-26,39,lakshmi.bhatt334@email.com,9730238228,Chandigarh,Punjab,Software Engineer,722962,Retail,Verified,2010-09-21,BR1007
+CUST10626,Arjun,Kumar,M,2005-12-22,20,arjun.kumar66@email.com,9673904893,Nashik,Maharashtra,Bank Employee,1699683,Premium,Verified,2012-06-08,BR1025
+CUST10627,Nisha,Das,F,1982-05-01,43,nisha.das28@email.com,9300459123,Delhi,Delhi,Business Owner,879764,Retail,Verified,2018-08-28,BR1005
+CUST10628,Kiara,Mehta,F,1981-02-11,44,kiara.mehta176@email.com,9450868832,Vadodara,Gujarat,Freelancer,360244,Retail,Verified,2012-06-26,BR1016
+CUST10629,Manish,Chatterjee,M,1997-11-27,28,manish.chatterjee443@email.com,9978209248,Mysuru,Karnataka,Student,516509,Retail,Verified,2022-11-25,BR1002
+CUST10630,Nisha,Gupta,F,2000-01-30,25,nisha.gupta66@email.com,9985388850,Ludhiana,Punjab,Bank Employee,511500,Retail,Verified,2015-07-16,BR1021
+CUST10631,Aditi,Malhotra,F,1999-01-17,26,aditi.malhotra718@email.com,9864126144,Indore,Madhya Pradesh,Civil Engineer,395528,Retail,Verified,2013-12-05,BR1014
+CUST10632,Anika,Rao,F,1993-10-06,32,anika.rao716@email.com,9146884366,Indore,Madhya Pradesh,Sales Manager,4102798,HNI,Verified,2013-07-17,BR1012
+CUST10633,Tanvi,Chawla,F,2003-03-30,22,tanvi.chawla378@email.com,9182177360,Lucknow,Uttar Pradesh,Doctor,9400103,HNI,Verified,2017-04-24,BR1021
+CUST10634,Kavya,Rao,F,1977-09-04,48,kavya.rao352@email.com,9900965698,Kolkata,West Bengal,Bank Employee,328015,Retail,Verified,2018-11-24,BR1016
+CUST10635,Aarav,Patel,M,1965-04-15,60,aarav.patel85@email.com,9688870662,Ludhiana,Punjab,Sales Manager,786796,Retail,Verified,2019-10-26,BR1029
+CUST10636,Nikhil,Pandey,M,1980-01-16,45,nikhil.pandey302@email.com,9233306531,Raipur,Chhattisgarh,Data Analyst,318943,Retail,Verified,2013-10-11,BR1005
+CUST10637,Deepak,Trivedi,M,1956-01-03,69,deepak.trivedi915@email.com,9824823116,Vadodara,Gujarat,Data Analyst,675481,Retail,Verified,2025-08-17,BR1008
+CUST10638,Ajay,Chawla,M,2001-11-28,24,ajay.chawla54@email.com,9742318110,Nashik,Maharashtra,Software Engineer,1719187,Premium,Verified,2018-06-19,BR1021
+CUST10639,Yash,Mehta,M,1988-08-11,37,yash.mehta346@email.com,9981033677,Varanasi,Uttar Pradesh,Business Owner,316817,Retail,Verified,2011-06-02,BR1007
+CUST10640,Aryan,Nair,M,1970-01-23,55,aryan.nair576@email.com,9773006812,Mysuru,Karnataka,Business Owner,837395,Retail,Verified,2022-02-24,BR1005
+CUST10641,Sneha,Nair,F,1975-11-07,50,sneha.nair13@email.com,9517885994,Kolkata,West Bengal,Business Owner,482055,Retail,Verified,2011-06-25,BR1003
+CUST10642,Anjali,Kapoor,F,1988-02-07,37,anjali.kapoor730@email.com,9675720531,Mumbai,Maharashtra,Pharmacist,10881495,HNI,Verified,2012-02-16,BR1002
+CUST10643,Anjali,Shah,F,1989-11-10,36,anjali.shah872@email.com,9815509975,Vadodara,Gujarat,Student,12169201,Corporate,Verified,2010-05-25,BR1029
+CUST10644,Pooja,Pillai,F,1975-11-08,50,pooja.pillai317@email.com,9353828616,Surat,Gujarat,Freelancer,1387810,Premium,Verified,2023-11-26,BR1018
+CUST10645,Vivaan,Reddy,M,1988-08-07,37,vivaan.reddy946@email.com,9878793986,Bhopal,Madhya Pradesh,Architect,694000,Retail,Rejected,2019-12-15,BR1009
+CUST10646,Myra,Patel,F,1983-06-28,42,myra.patel235@email.com,9886916528,Nashik,Maharashtra,Lawyer,1770095,Premium,Verified,2014-08-14,BR1025
+CUST10647,Yash,Chauhan,M,1977-04-12,48,yash.chauhan330@email.com,9297080451,Ranchi,Jharkhand,Retired,2175201,Premium,Verified,2011-06-14,BR1021
+CUST10648,Diya,Gupta,F,1959-09-04,66,diya.gupta852@email.com,9953875024,Nashik,Maharashtra,Business Owner,5413797,HNI,Verified,2011-10-03,BR1004
+CUST10649,Sunita,Das,F,1982-12-11,43,sunita.das293@email.com,9718928228,Pune,Maharashtra,Retired,744613,Retail,Pending,2014-07-08,BR1023
+CUST10650,Sonal,Naidu,F,1998-03-03,27,sonal.naidu518@email.com,9754332056,Delhi,Delhi,Freelancer,475915,Retail,Verified,2020-10-23,BR1011
+CUST10651,Varun,Bose,M,1993-05-05,32,varun.bose567@email.com,9880232602,Dehradun,Uttarakhand,Government Employee,2148190,Premium,Verified,2020-05-26,BR1002
+CUST10652,Kavya,Singh,F,1988-08-27,37,kavya.singh159@email.com,9303609169,Patna,Bihar,Software Engineer,649421,Retail,Verified,2021-03-25,BR1019
+CUST10653,Meera,Bose,F,1992-04-21,33,meera.bose907@email.com,9141690057,Coimbatore,Tamil Nadu,Doctor,813331,Retail,Verified,2022-09-08,BR1023
+CUST10654,Krishna,Trivedi,M,1994-02-21,31,krishna.trivedi714@email.com,9161959861,Jaipur,Rajasthan,Bank Employee,10697715,HNI,Pending,2015-07-15,BR1024
+CUST10655,Nikhil,Verma,M,1987-06-04,38,nikhil.verma261@email.com,9365659616,Nashik,Maharashtra,Architect,1448051,Premium,Verified,2024-11-11,BR1022
+CUST10656,Aarav,Nair,M,1963-04-13,62,aarav.nair932@email.com,9302747423,Nashik,Maharashtra,Freelancer,3848022,HNI,Verified,2019-07-29,BR1022
+CUST10657,Preeti,Singh,F,1999-12-01,26,preeti.singh112@email.com,9783093341,Patna,Bihar,Pharmacist,9405653,HNI,Verified,2017-09-22,BR1021
+CUST10658,Rohan,Desai,M,1973-10-18,52,rohan.desai2@email.com,9204014085,Varanasi,Uttar Pradesh,Teacher,623066,Retail,Verified,2019-05-16,BR1023
+CUST10659,Anjali,Singh,F,1993-08-30,32,anjali.singh515@email.com,9218367418,Pune,Maharashtra,Retired,440857,Retail,Verified,2014-10-08,BR1005
+CUST10660,Krishna,Verma,M,1971-05-24,54,krishna.verma82@email.com,9414741200,Ranchi,Jharkhand,Teacher,728649,Retail,Verified,2016-03-17,BR1024
+CUST10661,Rahul,Sharma,M,1976-01-24,49,rahul.sharma770@email.com,9107759564,Bhopal,Madhya Pradesh,Pharmacist,919937,Premium,Verified,2010-12-09,BR1015
+CUST10662,Krishna,Pillai,M,1955-08-26,70,krishna.pillai619@email.com,9561122319,Coimbatore,Tamil Nadu,Lawyer,578749,Retail,Verified,2017-09-11,BR1019
+CUST10663,Radha,Mehta,F,1987-05-29,38,radha.mehta4@email.com,9590613316,Vadodara,Gujarat,Bank Employee,360022,Retail,Verified,2013-02-11,BR1012
+CUST10664,Suresh,Nair,M,2002-08-09,23,suresh.nair528@email.com,9543591301,Jaipur,Rajasthan,Business Owner,1672654,Premium,Verified,2024-04-24,BR1022
+CUST10665,Saanvi,Chawla,F,1987-04-26,38,saanvi.chawla622@email.com,9620266724,Dehradun,Uttarakhand,Bank Employee,9336927,Corporate,Verified,2011-10-29,BR1001
+CUST10666,Sneha,Chauhan,F,1997-09-18,28,sneha.chauhan622@email.com,9309462280,Vadodara,Gujarat,Chartered Accountant,2439893,Premium,Verified,2022-10-29,BR1027
+CUST10667,Arjun,Menon,M,1962-10-24,63,arjun.menon978@email.com,9224208992,Lucknow,Uttar Pradesh,Student,1878957,Premium,Verified,2015-05-28,BR1026
+CUST10668,Krishna,Rao,M,1963-01-09,62,krishna.rao785@email.com,9401031950,Chennai,Tamil Nadu,Sales Manager,14367782,Corporate,Verified,2024-12-08,BR1013
+CUST10669,Tanvi,Bhatt,F,1966-01-16,59,tanvi.bhatt955@email.com,9718445315,Vadodara,Gujarat,Architect,8083477,HNI,Verified,2017-09-12,BR1004
+CUST10670,Aditi,Shah,F,1989-03-28,36,aditi.shah119@email.com,9412433640,Nashik,Maharashtra,Teacher,1389408,Premium,Verified,2017-08-19,BR1020
+CUST10671,Gaurav,Nair,M,1987-12-29,38,gaurav.nair64@email.com,9733571870,Hyderabad,Telangana,Data Analyst,698663,Retail,Verified,2018-09-15,BR1027
+CUST10672,Priya,Trivedi,F,1987-10-01,38,priya.trivedi405@email.com,9109866101,Ranchi,Jharkhand,Data Analyst,6226917,HNI,Verified,2017-02-01,BR1021
+CUST10673,Ajay,Singh,M,1974-08-22,51,ajay.singh317@email.com,9639424260,Bhopal,Madhya Pradesh,Doctor,597158,Retail,Verified,2025-11-05,BR1021
+CUST10674,Anjali,Pandey,F,1974-05-09,51,anjali.pandey848@email.com,9869621966,Bhopal,Madhya Pradesh,Business Owner,1023339,Premium,Verified,2015-01-18,BR1009
+CUST10675,Yash,Mishra,M,1971-01-23,54,yash.mishra562@email.com,9521213424,Dehradun,Uttarakhand,Lawyer,2282549,Premium,Verified,2020-08-14,BR1015
+CUST10676,Rekha,Bose,F,1990-01-31,35,rekha.bose404@email.com,9204496093,Delhi,Delhi,Chartered Accountant,2360407,Premium,Verified,2023-01-07,BR1016
+CUST10677,Pranav,Chauhan,M,1982-04-12,43,pranav.chauhan919@email.com,9255502389,Indore,Madhya Pradesh,Business Owner,444243,Retail,Verified,2014-05-22,BR1020
+CUST10678,Karan,Desai,M,1964-02-23,61,karan.desai949@email.com,9160485496,Vadodara,Gujarat,Doctor,7144624,Corporate,Verified,2020-08-17,BR1025
+CUST10679,Vivaan,Nair,M,2001-03-29,24,vivaan.nair35@email.com,9227563259,Nashik,Maharashtra,Sales Manager,455785,Retail,Verified,2016-10-15,BR1010
+CUST10680,Rajesh,Desai,M,1988-09-04,37,rajesh.desai648@email.com,9801363302,Thiruvananthapuram,Kerala,Retired,10734717,Corporate,Verified,2012-09-10,BR1022
+CUST10681,Aditya,Nair,M,1998-11-21,27,aditya.nair711@email.com,9900323451,Nashik,Maharashtra,Doctor,10544648,HNI,Verified,2014-01-23,BR1021
+CUST10682,Meera,Chawla,F,1993-11-27,32,meera.chawla416@email.com,9972810297,Lucknow,Uttar Pradesh,Software Engineer,641027,Retail,Verified,2022-01-12,BR1018
+CUST10683,Diya,Pillai,F,2003-05-10,22,diya.pillai186@email.com,9743281527,Ludhiana,Punjab,Government Employee,2480222,Premium,Verified,2020-01-12,BR1026
+CUST10684,Ira,Verma,F,1966-07-23,59,ira.verma87@email.com,9233913984,Guwahati,Assam,HR Manager,2079641,Premium,Verified,2022-03-18,BR1006
+CUST10685,Amit,Bhatt,M,1955-01-03,70,amit.bhatt144@email.com,9719625768,Ahmedabad,Gujarat,Student,844675,Retail,Verified,2021-09-21,BR1009
+CUST10686,Swati,Joshi,F,2000-10-22,25,swati.joshi146@email.com,9421810334,Kolkata,West Bengal,Business Owner,346908,Retail,Pending,2023-07-04,BR1022
+CUST10687,Anil,Agarwal,M,1979-11-20,46,anil.agarwal391@email.com,9797684086,Hyderabad,Telangana,Government Employee,2053117,Premium,Verified,2011-11-14,BR1023
+CUST10688,Kritika,Chatterjee,F,1967-11-07,58,kritika.chatterjee578@email.com,9805789882,Patna,Bihar,HR Manager,582486,Retail,Verified,2019-06-01,BR1006
+CUST10689,Rahul,Naidu,M,1993-11-26,32,rahul.naidu545@email.com,9218101000,Coimbatore,Tamil Nadu,Data Analyst,5681594,Corporate,Verified,2017-05-22,BR1000
+CUST10690,Karan,Chauhan,M,1984-12-02,41,karan.chauhan387@email.com,9338612895,Thiruvananthapuram,Kerala,Bank Employee,536732,Retail,Pending,2012-10-08,BR1008
+CUST10691,Siddharth,Desai,M,1982-07-03,43,siddharth.desai565@email.com,9391041983,Guwahati,Assam,Architect,2009310,Premium,Verified,2011-01-28,BR1026
+CUST10692,Rahul,Trivedi,M,1989-12-13,36,rahul.trivedi607@email.com,9236979608,Pune,Maharashtra,Marketing Executive,2056940,Premium,Verified,2021-07-09,BR1011
+CUST10693,Deepak,Reddy,M,1967-10-20,58,deepak.reddy695@email.com,9753589856,Coimbatore,Tamil Nadu,Freelancer,2421315,Premium,Verified,2014-02-08,BR1018
+CUST10694,Neha,Naidu,F,1997-01-17,28,neha.naidu651@email.com,9193353560,Surat,Gujarat,Civil Engineer,748544,Retail,Verified,2017-01-05,BR1009
+CUST10695,Rajesh,Iyer,M,1961-11-18,64,rajesh.iyer762@email.com,9406930025,Mysuru,Karnataka,Data Analyst,3463206,HNI,Pending,2010-03-29,BR1007
+CUST10696,Kritika,Pillai,F,1967-03-29,58,kritika.pillai15@email.com,9761732704,Bhopal,Madhya Pradesh,Business Owner,858271,Retail,Pending,2010-03-01,BR1015
+CUST10697,Preeti,Joshi,F,1985-12-15,40,preeti.joshi988@email.com,9280960216,Ahmedabad,Gujarat,HR Manager,2334616,Premium,Pending,2013-12-03,BR1023
+CUST10698,Karan,Pandey,M,1966-12-17,59,karan.pandey383@email.com,9221583552,Surat,Gujarat,Lawyer,7220492,Corporate,Pending,2015-08-09,BR1011
+CUST10699,Kabir,Singh,M,1998-05-06,27,kabir.singh952@email.com,9790387684,Lucknow,Uttar Pradesh,HR Manager,896474,Retail,Verified,2010-10-18,BR1008
+CUST10700,Tanvi,Kapoor,F,1998-10-21,27,tanvi.kapoor110@email.com,9105534508,Mumbai,Maharashtra,Consultant,782716,Retail,Verified,2014-03-06,BR1011
+CUST10701,Neha,Sharma,F,1964-02-03,61,neha.sharma127@email.com,9623354821,Nagpur,Maharashtra,Software Engineer,854797,Retail,Verified,2024-09-23,BR1015
+CUST10702,Anika,Menon,F,1990-06-21,35,anika.menon450@email.com,9804674903,Kochi,Kerala,Retired,491031,Retail,Verified,2017-12-07,BR1009
+CUST10703,Saanvi,Agarwal,F,1972-10-21,53,saanvi.agarwal923@email.com,9133937268,Chennai,Tamil Nadu,Government Employee,440173,Retail,Verified,2020-10-01,BR1006
+CUST10704,Ira,Chatterjee,F,1998-11-16,27,ira.chatterjee744@email.com,9896601758,Patna,Bihar,Bank Employee,1581339,Premium,Verified,2012-06-02,BR1015
+CUST10705,Arjun,Reddy,M,1985-11-15,40,arjun.reddy612@email.com,9891811110,Surat,Gujarat,Software Engineer,1009136,Premium,Verified,2016-06-29,BR1000
+CUST10706,Meera,Iyer,F,1993-06-25,32,meera.iyer786@email.com,9223501774,Ahmedabad,Gujarat,Marketing Executive,836073,Retail,Rejected,2015-07-20,BR1019
+CUST10707,Kiara,Menon,F,1964-03-31,61,kiara.menon124@email.com,9242051544,Ludhiana,Punjab,Bank Employee,489989,Retail,Verified,2014-04-24,BR1023
+CUST10708,Amit,Sharma,M,1972-11-28,53,amit.sharma228@email.com,9460968220,Delhi,Delhi,Freelancer,727082,Retail,Verified,2021-06-08,BR1027
+CUST10709,Anjali,Verma,F,1982-04-19,43,anjali.verma328@email.com,9151063294,Chennai,Tamil Nadu,Government Employee,668075,Retail,Verified,2011-03-04,BR1008
+CUST10710,Kiara,Singh,F,1997-05-08,28,kiara.singh373@email.com,9458932723,Jaipur,Rajasthan,Civil Engineer,1287638,Premium,Verified,2025-01-02,BR1029
+CUST10711,Deepak,Joshi,M,1966-09-09,59,deepak.joshi244@email.com,9798198840,Chandigarh,Punjab,Marketing Executive,2458042,Premium,Verified,2018-08-13,BR1011
+CUST10712,Aryan,Nair,M,1966-09-15,59,aryan.nair722@email.com,9578641679,Nashik,Maharashtra,Doctor,2130109,Premium,Verified,2022-04-05,BR1023
+CUST10713,Isha,Desai,F,1997-07-17,28,isha.desai429@email.com,9691090234,Thiruvananthapuram,Kerala,Marketing Executive,461137,Retail,Verified,2022-07-27,BR1006
+CUST10714,Tanvi,Agarwal,F,1995-03-27,30,tanvi.agarwal537@email.com,9641025679,Nashik,Maharashtra,Software Engineer,757311,Retail,Verified,2016-02-24,BR1022
+CUST10715,Kabir,Verma,M,2005-10-17,20,kabir.verma702@email.com,9671735145,Mumbai,Maharashtra,HR Manager,18110312,Corporate,Rejected,2013-09-17,BR1025
+CUST10716,Rekha,Pillai,F,1989-06-18,36,rekha.pillai164@email.com,9714070777,Patna,Bihar,Business Owner,584682,Retail,Verified,2010-03-14,BR1024
+CUST10717,Divya,Shah,F,2002-02-08,23,divya.shah176@email.com,9340442416,Jaipur,Rajasthan,Business Analyst,7004929,HNI,Verified,2016-07-18,BR1009
+CUST10718,Rajesh,Reddy,M,1979-12-02,46,rajesh.reddy548@email.com,9224752527,Varanasi,Uttar Pradesh,Software Engineer,354022,Retail,Verified,2024-03-10,BR1004
+CUST10719,Priya,Iyer,F,2004-04-11,21,priya.iyer844@email.com,9481697128,Jaipur,Rajasthan,Sales Manager,609220,Retail,Verified,2016-04-10,BR1023
+CUST10720,Rohan,Sharma,M,2003-03-19,22,rohan.sharma891@email.com,9772408958,Vadodara,Gujarat,Architect,2415407,Premium,Verified,2019-12-02,BR1027
+CUST10721,Rahul,Patel,M,1973-04-18,52,rahul.patel748@email.com,9879843791,Guwahati,Assam,Freelancer,1226404,Premium,Verified,2020-09-29,BR1020
+CUST10722,Nikhil,Rao,M,1996-03-19,29,nikhil.rao664@email.com,9402842708,Pune,Maharashtra,Software Engineer,10729533,HNI,Verified,2013-12-26,BR1026
+CUST10723,Kritika,Kapoor,F,1971-11-08,54,kritika.kapoor742@email.com,9665624165,Delhi,Delhi,Chartered Accountant,557167,Retail,Verified,2010-04-07,BR1004
+CUST10724,Sanjay,Bose,M,1956-11-09,69,sanjay.bose275@email.com,9253153814,Chennai,Tamil Nadu,Architect,345864,Retail,Verified,2010-03-18,BR1026
+CUST10725,Manish,Desai,M,1985-05-11,40,manish.desai836@email.com,9275175014,Dehradun,Uttarakhand,Civil Engineer,445993,Retail,Verified,2013-06-19,BR1022
+CUST10726,Vivaan,Joshi,M,1978-12-30,47,vivaan.joshi106@email.com,9649264485,Nashik,Maharashtra,Freelancer,346688,Retail,Verified,2015-01-12,BR1017
+CUST10727,Ishaan,Chatterjee,M,1989-07-29,36,ishaan.chatterjee504@email.com,9282062648,Hyderabad,Telangana,Doctor,2335328,Premium,Verified,2016-04-27,BR1011
+CUST10728,Diya,Kapoor,F,1984-12-09,41,diya.kapoor439@email.com,9669599249,Chennai,Tamil Nadu,Lawyer,5035088,HNI,Verified,2025-03-28,BR1011
+CUST10729,Myra,Saxena,F,1982-01-20,43,myra.saxena956@email.com,9384972125,Visakhapatnam,Andhra Pradesh,Teacher,408970,Retail,Verified,2013-05-02,BR1026
+CUST10730,Rahul,Reddy,M,1990-01-16,35,rahul.reddy983@email.com,9880296481,Indore,Madhya Pradesh,Marketing Executive,1041167,Premium,Verified,2017-03-31,BR1023
+CUST10731,Reyansh,Trivedi,M,1989-07-17,36,reyansh.trivedi142@email.com,9961292259,Kochi,Kerala,Sales Manager,804667,Retail,Verified,2022-04-28,BR1010
+CUST10732,Shreya,Joshi,F,1999-03-12,26,shreya.joshi592@email.com,9933859910,Patna,Bihar,Sales Manager,1075360,Premium,Verified,2015-04-11,BR1017
+CUST10733,Saanvi,Gupta,F,1956-07-16,69,saanvi.gupta370@email.com,9936065712,Kochi,Kerala,Chartered Accountant,440082,Retail,Verified,2013-03-26,BR1017
+CUST10734,Anika,Gupta,F,1975-02-24,50,anika.gupta381@email.com,9158071545,Mumbai,Maharashtra,Doctor,450026,Retail,Verified,2011-08-28,BR1023
+CUST10735,Radha,Kapoor,F,1969-03-11,56,radha.kapoor583@email.com,9992352458,Bengaluru,Karnataka,Freelancer,382830,Retail,Verified,2014-02-03,BR1004
+CUST10736,Sunita,Reddy,F,2002-04-27,23,sunita.reddy114@email.com,9267382753,Ludhiana,Punjab,Business Analyst,653723,Retail,Verified,2010-09-21,BR1009
+CUST10737,Siddharth,Rao,M,1955-12-23,70,siddharth.rao314@email.com,9861661789,Coimbatore,Tamil Nadu,Sales Manager,776364,Retail,Verified,2013-07-08,BR1026
+CUST10738,Diya,Pillai,F,1988-11-14,37,diya.pillai843@email.com,9901006821,Hyderabad,Telangana,Data Analyst,358716,Retail,Verified,2011-09-25,BR1023
+CUST10739,Meera,Kumar,F,1991-05-06,34,meera.kumar277@email.com,9216394564,Raipur,Chhattisgarh,Doctor,689523,Retail,Verified,2023-07-13,BR1012
+CUST10740,Saanvi,Mehta,F,1980-04-26,45,saanvi.mehta193@email.com,9692374111,Pune,Maharashtra,Business Owner,522203,Retail,Verified,2010-09-23,BR1017
+CUST10741,Rohan,Iyer,M,2005-09-02,20,rohan.iyer96@email.com,9431361946,Mumbai,Maharashtra,Software Engineer,12055563,Corporate,Rejected,2016-05-02,BR1018
+CUST10742,Divya,Gupta,F,1983-03-19,42,divya.gupta418@email.com,9896127318,Thiruvananthapuram,Kerala,HR Manager,2373579,Premium,Verified,2013-05-15,BR1012
+CUST10743,Anil,Naidu,M,1989-04-13,36,anil.naidu699@email.com,9597256523,Bhopal,Madhya Pradesh,Teacher,5204874,HNI,Verified,2012-02-04,BR1018
+CUST10744,Aryan,Gupta,M,1967-08-21,58,aryan.gupta459@email.com,9943265140,Thiruvananthapuram,Kerala,Chartered Accountant,825986,Retail,Verified,2018-01-30,BR1022
+CUST10745,Ananya,Saxena,F,1989-10-10,36,ananya.saxena825@email.com,9116043585,Ahmedabad,Gujarat,Chartered Accountant,4768404,Corporate,Verified,2016-12-10,BR1006
+CUST10746,Nikhil,Nair,M,1995-10-21,30,nikhil.nair362@email.com,9195809173,Chandigarh,Punjab,Teacher,7199589,HNI,Verified,2020-05-02,BR1005
+CUST10747,Meera,Patel,F,1994-08-28,31,meera.patel373@email.com,9407761324,Nashik,Maharashtra,Bank Employee,429988,Retail,Verified,2023-11-25,BR1029
+CUST10748,Vikram,Agarwal,M,2000-12-22,25,vikram.agarwal461@email.com,9382208801,Dehradun,Uttarakhand,Business Analyst,18476610,Corporate,Verified,2024-06-10,BR1019
+CUST10749,Gaurav,Naidu,M,1976-12-18,49,gaurav.naidu163@email.com,9712176430,Ludhiana,Punjab,Bank Employee,462070,Retail,Verified,2015-01-02,BR1026
+CUST10750,Sonal,Das,F,1963-05-22,62,sonal.das185@email.com,9885740776,Kochi,Kerala,Doctor,861109,Retail,Pending,2018-11-26,BR1014
+CUST10751,Kiara,Bose,F,1984-06-28,41,kiara.bose286@email.com,9588100108,Delhi,Delhi,Business Analyst,809917,Retail,Verified,2020-07-16,BR1010
+CUST10752,Rajesh,Gupta,M,1983-09-22,42,rajesh.gupta485@email.com,9329158874,Guwahati,Assam,Business Analyst,15932087,Corporate,Verified,2010-07-07,BR1001
+CUST10753,Riya,Patel,F,1970-10-19,55,riya.patel893@email.com,9550672916,Delhi,Delhi,HR Manager,724745,Retail,Verified,2015-10-27,BR1004
+CUST10754,Ajay,Verma,M,1963-04-18,62,ajay.verma965@email.com,9550006352,Amritsar,Punjab,Student,611327,Retail,Verified,2025-06-13,BR1028
+CUST10755,Ashok,Chatterjee,M,1986-10-27,39,ashok.chatterjee741@email.com,9817219263,Varanasi,Uttar Pradesh,Pharmacist,310413,Retail,Verified,2017-04-06,BR1022
+CUST10756,Saanvi,Reddy,F,1996-02-24,29,saanvi.reddy534@email.com,9875548733,Varanasi,Uttar Pradesh,Software Engineer,631777,Retail,Rejected,2012-10-26,BR1004
+CUST10757,Anjali,Malhotra,F,1963-09-29,62,anjali.malhotra616@email.com,9505398280,Mumbai,Maharashtra,Business Owner,1781174,Premium,Verified,2014-04-15,BR1006
+CUST10758,Karan,Pandey,M,1987-08-21,38,karan.pandey424@email.com,9540649487,Bengaluru,Karnataka,Consultant,10874023,HNI,Verified,2022-03-02,BR1009
+CUST10759,Divya,Trivedi,F,1985-02-16,40,divya.trivedi556@email.com,9568018466,Chennai,Tamil Nadu,Bank Employee,749192,Retail,Verified,2024-10-17,BR1029
+CUST10760,Anjali,Singh,F,1963-11-26,62,anjali.singh107@email.com,9633010732,Delhi,Delhi,Architect,2262362,Premium,Pending,2012-03-27,BR1025
+CUST10761,Divya,Malhotra,F,1957-12-05,68,divya.malhotra118@email.com,9309981202,Vadodara,Gujarat,Student,10127424,HNI,Pending,2017-11-12,BR1009
+CUST10762,Sneha,Chauhan,F,1990-07-05,35,sneha.chauhan315@email.com,9953773144,Bengaluru,Karnataka,Freelancer,1494762,Premium,Verified,2010-02-04,BR1011
+CUST10763,Ananya,Sharma,F,1957-05-10,68,ananya.sharma175@email.com,9714381587,Hyderabad,Telangana,Freelancer,844172,Retail,Verified,2018-10-12,BR1025
+CUST10764,Suresh,Chawla,M,1990-04-15,35,suresh.chawla413@email.com,9441584059,Raipur,Chhattisgarh,HR Manager,1170261,Premium,Verified,2015-03-08,BR1001
+CUST10765,Ashok,Naidu,M,1966-05-02,59,ashok.naidu972@email.com,9446179340,Surat,Gujarat,Business Owner,2498391,Premium,Verified,2010-07-30,BR1003
+CUST10766,Saanvi,Chawla,F,1968-09-24,57,saanvi.chawla761@email.com,9888308138,Bengaluru,Karnataka,Chartered Accountant,2099139,Premium,Rejected,2024-03-25,BR1019
+CUST10767,Aadhya,Mehta,F,1974-11-23,51,aadhya.mehta676@email.com,9155564923,Lucknow,Uttar Pradesh,Marketing Executive,557167,Retail,Verified,2013-03-23,BR1006
+CUST10768,Rajesh,Malhotra,M,1964-04-11,61,rajesh.malhotra269@email.com,9293947512,Chennai,Tamil Nadu,Teacher,4879603,HNI,Verified,2018-02-08,BR1014
+CUST10769,Sanjay,Nair,M,1999-01-20,26,sanjay.nair704@email.com,9550871833,Ranchi,Jharkhand,Bank Employee,810150,Retail,Verified,2024-03-18,BR1000
+CUST10770,Lakshmi,Rao,F,1971-02-17,54,lakshmi.rao352@email.com,9472356185,Lucknow,Uttar Pradesh,Student,3027652,HNI,Rejected,2023-06-17,BR1000
+CUST10771,Reyansh,Pillai,M,1977-10-31,48,reyansh.pillai525@email.com,9917075631,Varanasi,Uttar Pradesh,Chartered Accountant,330990,Retail,Verified,2018-03-09,BR1003
+CUST10772,Aryan,Gupta,M,1957-08-24,68,aryan.gupta205@email.com,9198751865,Chandigarh,Punjab,Consultant,432729,Retail,Verified,2024-08-15,BR1004
+CUST10773,Kavya,Desai,F,1999-06-25,26,kavya.desai704@email.com,9870298232,Nagpur,Maharashtra,Marketing Executive,5401780,HNI,Pending,2012-04-22,BR1016
+CUST10774,Aadhya,Naidu,F,1973-06-19,52,aadhya.naidu638@email.com,9215490714,Mysuru,Karnataka,Architect,767830,Retail,Verified,2014-06-25,BR1015
+CUST10775,Neha,Saxena,F,1960-10-06,65,neha.saxena619@email.com,9987647778,Indore,Madhya Pradesh,HR Manager,9375442,HNI,Verified,2010-09-03,BR1005
+CUST10776,Reyansh,Naidu,M,1983-12-13,42,reyansh.naidu381@email.com,9255735166,Nagpur,Maharashtra,Lawyer,557234,Retail,Verified,2017-02-22,BR1025
+CUST10777,Ashok,Kumar,M,1974-03-06,51,ashok.kumar291@email.com,9746179886,Indore,Madhya Pradesh,Business Owner,2077846,Premium,Verified,2012-04-23,BR1018
+CUST10778,Preeti,Kapoor,F,1961-09-17,64,preeti.kapoor202@email.com,9153321738,Guwahati,Assam,Student,1566440,Premium,Verified,2016-02-27,BR1028
+CUST10779,Ira,Nair,F,1995-08-15,30,ira.nair19@email.com,9791131756,Pune,Maharashtra,Pharmacist,701455,Retail,Rejected,2020-05-10,BR1019
+CUST10780,Myra,Pandey,F,1991-02-20,34,myra.pandey72@email.com,9604544144,Mumbai,Maharashtra,Doctor,853138,Retail,Verified,2019-04-24,BR1028
+CUST10781,Riya,Kumar,F,1986-01-09,39,riya.kumar306@email.com,9847814942,Coimbatore,Tamil Nadu,Retired,628387,Retail,Verified,2024-05-18,BR1002
+CUST10782,Ajay,Agarwal,M,1964-03-20,61,ajay.agarwal883@email.com,9838303704,Bengaluru,Karnataka,Freelancer,310901,Retail,Verified,2011-12-23,BR1007
+CUST10783,Gaurav,Saxena,M,1988-02-04,37,gaurav.saxena905@email.com,9942827240,Raipur,Chhattisgarh,Business Analyst,305181,Retail,Verified,2016-10-28,BR1028
+CUST10784,Rohan,Kumar,M,1989-01-19,36,rohan.kumar130@email.com,9442880849,Jaipur,Rajasthan,Chartered Accountant,444455,Retail,Verified,2019-04-09,BR1022
+CUST10785,Kritika,Nair,F,2001-10-23,24,kritika.nair232@email.com,9198568826,Surat,Gujarat,Marketing Executive,813911,Retail,Verified,2025-12-15,BR1007
+CUST10786,Karan,Joshi,M,1976-09-29,49,karan.joshi996@email.com,9631078882,Vadodara,Gujarat,Business Analyst,2357448,Premium,Verified,2025-01-14,BR1020
+CUST10787,Vikram,Pandey,M,1989-07-18,36,vikram.pandey880@email.com,9436466691,Kolkata,West Bengal,Civil Engineer,518797,Retail,Verified,2024-09-12,BR1015
+CUST10788,Pranav,Pillai,M,1964-06-24,61,pranav.pillai208@email.com,9937541239,Varanasi,Uttar Pradesh,Bank Employee,681308,Retail,Verified,2016-03-26,BR1004
+CUST10789,Aadhya,Bhatt,F,1982-07-22,43,aadhya.bhatt247@email.com,9117811159,Dehradun,Uttarakhand,Retired,1866691,Premium,Verified,2010-08-23,BR1018
+CUST10790,Kritika,Pillai,F,1995-08-11,30,kritika.pillai218@email.com,9261727042,Kochi,Kerala,Bank Employee,877035,Retail,Verified,2021-05-23,BR1008
+CUST10791,Ananya,Das,F,1979-06-16,46,ananya.das302@email.com,9303419997,Kochi,Kerala,Bank Employee,701103,Retail,Verified,2016-03-10,BR1003
+CUST10792,Divya,Chatterjee,F,1964-10-17,61,divya.chatterjee917@email.com,9138319651,Vadodara,Gujarat,Pharmacist,1360493,Premium,Verified,2011-06-24,BR1001
+CUST10793,Rohan,Mehta,M,1991-04-18,34,rohan.mehta805@email.com,9318587507,Coimbatore,Tamil Nadu,Consultant,581298,Retail,Verified,2025-10-31,BR1012
+CUST10794,Sunita,Sharma,F,1963-06-16,62,sunita.sharma175@email.com,9438349464,Pune,Maharashtra,Teacher,7622490,HNI,Verified,2017-06-14,BR1016
+CUST10795,Myra,Sharma,F,1997-07-30,28,myra.sharma609@email.com,9478111358,Nagpur,Maharashtra,Student,576648,Retail,Verified,2020-12-14,BR1010
+CUST10796,Nikhil,Nair,M,1959-01-20,66,nikhil.nair172@email.com,9910667004,Raipur,Chhattisgarh,Chartered Accountant,604777,Retail,Verified,2012-03-30,BR1000
+CUST10797,Lakshmi,Desai,F,1985-02-11,40,lakshmi.desai374@email.com,9592579883,Indore,Madhya Pradesh,Software Engineer,1439681,Premium,Verified,2016-10-02,BR1015
+CUST10798,Tanvi,Pillai,F,1998-06-15,27,tanvi.pillai676@email.com,9252077412,Chennai,Tamil Nadu,Consultant,1210170,Premium,Verified,2015-06-25,BR1008
+CUST10799,Neha,Gupta,F,1963-01-04,62,neha.gupta982@email.com,9665761958,Kolkata,West Bengal,Government Employee,16574977,Corporate,Verified,2025-03-25,BR1029
